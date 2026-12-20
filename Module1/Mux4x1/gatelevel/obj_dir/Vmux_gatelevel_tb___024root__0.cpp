@@ -1,0 +1,236 @@
+// Verilated -*- C++ -*-
+// DESCRIPTION: Verilator output: Design implementation internals
+// See Vmux_gatelevel_tb.h for the primary calling header
+
+#include "Vmux_gatelevel_tb__pch.h"
+
+VlCoroutine Vmux_gatelevel_tb___024root___eval_initial__TOP__Vtiming__0(Vmux_gatelevel_tb___024root* vlSelf);
+
+void Vmux_gatelevel_tb___024root___eval_initial(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_initial\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    {
+        // Inlined CFunc: _eval_initial__TOP
+        vlSymsp->_vm_contextp__->dumpfile("mux4x1_gatelevel.vcd"s);
+        vlSymsp->_traceDumpOpen();
+    }
+    Vmux_gatelevel_tb___024root___eval_initial__TOP__Vtiming__0(vlSelf);
+}
+
+void Vmux_gatelevel_tb___024root___eval_sample(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_sample\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+}
+
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vmux_gatelevel_tb___024root___dump_triggers__ico(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag);
+#endif  // VL_DEBUG
+
+bool Vmux_gatelevel_tb___024root___eval_ico(Vmux_gatelevel_tb___024root* vlSelf, CData/*0:0*/ firstIteration) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_ico\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    vlSelfRef.__VicoTriggered[0U] = ((0xfffffffffffffffeULL 
+                                      & vlSelfRef.__VicoTriggered[0U]) 
+                                     | (IData)((IData)(firstIteration)));
+#ifdef VL_DEBUG
+    if (VL_UNLIKELY(vlSymsp->_vm_contextp__->debug())) {
+        Vmux_gatelevel_tb___024root___dump_triggers__ico(vlSelfRef.__VicoTriggered, "ico"s);
+    }
+#endif
+    return (0U);
+}
+
+void Vmux_gatelevel_tb___024root___trigger_orInto__act_vec_vec(VlUnpacked<QData/*63:0*/, 1> &out, const VlUnpacked<QData/*63:0*/, 1> &in);
+#ifdef VL_DEBUG
+VL_ATTR_COLD void Vmux_gatelevel_tb___024root___dump_triggers__act(const VlUnpacked<QData/*63:0*/, 1> &triggers, const std::string &tag);
+#endif  // VL_DEBUG
+bool Vmux_gatelevel_tb___024root___trigger_anySet__act(const VlUnpacked<QData/*63:0*/, 1> &in);
+
+bool Vmux_gatelevel_tb___024root___eval_act(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_act\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Locals
+    CData/*0:0*/ __VactExecute;
+    // Body
+    {
+        // Inlined CFunc: _eval_triggers_vec__act
+        vlSelfRef.__VactTriggered[0U] = (QData)((IData)(vlSelfRef.__VdlySched.awaitingCurrentTime()));
+    }
+    Vmux_gatelevel_tb___024root___trigger_orInto__act_vec_vec(vlSelfRef.__VactTriggered, vlSelfRef.__VactTriggeredAcc);
+#ifdef VL_DEBUG
+    if (VL_UNLIKELY(vlSymsp->_vm_contextp__->debug())) {
+        Vmux_gatelevel_tb___024root___dump_triggers__act(vlSelfRef.__VactTriggered, "act"s);
+    }
+#endif
+    Vmux_gatelevel_tb___024root___trigger_orInto__act_vec_vec(vlSelfRef.__VnbaTriggered, vlSelfRef.__VactTriggered);
+    __VactExecute = Vmux_gatelevel_tb___024root___trigger_anySet__act(vlSelfRef.__VactTriggered);
+    if (__VactExecute) {
+        vlSelfRef.__VactTriggeredAcc.fill(0ULL);
+        {
+            // Inlined CFunc: _timing_resume
+            if ((1ULL & vlSelfRef.__VactTriggered[0U])) {
+                vlSelfRef.__VdlySched.resume();
+            }
+        }
+    }
+    return (__VactExecute);
+}
+
+bool Vmux_gatelevel_tb___024root___eval_inact(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_inact\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Locals
+    CData/*0:0*/ __VinactExecute;
+    // Body
+    __VinactExecute = vlSelfRef.__VdlySched.awaitingZeroDelay();
+    if (__VinactExecute) {
+        VL_FATAL_MT("mux_gatelevel_tb.v", 1, "", "ZERODLY: Design Verilated with '--no-sched-zero-delay', but #0 delay executed at runtime");
+    }
+    return (__VinactExecute);
+}
+
+void Vmux_gatelevel_tb___024root___trigger_clear__act(VlUnpacked<QData/*63:0*/, 1> &out);
+
+bool Vmux_gatelevel_tb___024root___eval_nba(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_nba\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Locals
+    CData/*0:0*/ __VnbaExecute;
+    // Body
+    __VnbaExecute = Vmux_gatelevel_tb___024root___trigger_anySet__act(vlSelfRef.__VnbaTriggered);
+    if (__VnbaExecute) {
+        Vmux_gatelevel_tb___024root___trigger_clear__act(vlSelfRef.__VnbaTriggered);
+    }
+    return (__VnbaExecute);
+}
+
+bool Vmux_gatelevel_tb___024root___eval_obs(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_obs\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    return (0U);
+}
+
+bool Vmux_gatelevel_tb___024root___eval_react(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_react\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    return (0U);
+}
+
+void Vmux_gatelevel_tb___024root___eval_postponed(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_postponed\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+}
+
+VlCoroutine Vmux_gatelevel_tb___024root___eval_initial__TOP__Vtiming__0(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_initial__TOP__Vtiming__0\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    VL_WRITEF_NX("GATELEVEL 4x1 MUX TEST\nSEL | IN     | OUT\n----------------------\n",0);
+    vlSelfRef.mux_gatelevel_tb__DOT__in = 0x0dU;
+    vlSelfRef.mux_gatelevel_tb__DOT__sel = 0U;
+    co_await vlSelfRef.__VdlySched.delay(0x0000000000002710ULL, 
+                                         nullptr, "mux_gatelevel_tb.v", 
+                                         20);
+    VL_WRITEF_NX("%b  | %b |  %b\n",3, '#',2,vlSelfRef.mux_gatelevel_tb__DOT__sel
+                 , '#',4,(IData)(vlSelfRef.mux_gatelevel_tb__DOT__in)
+                 , '#',1,vlSelfRef.mux_gatelevel_tb__DOT__out);
+    vlSelfRef.mux_gatelevel_tb__DOT__sel = 1U;
+    co_await vlSelfRef.__VdlySched.delay(0x0000000000002710ULL, 
+                                         nullptr, "mux_gatelevel_tb.v", 
+                                         21);
+    VL_WRITEF_NX("%b  | %b |  %b\n",3, '#',2,vlSelfRef.mux_gatelevel_tb__DOT__sel
+                 , '#',4,(IData)(vlSelfRef.mux_gatelevel_tb__DOT__in)
+                 , '#',1,vlSelfRef.mux_gatelevel_tb__DOT__out);
+    vlSelfRef.mux_gatelevel_tb__DOT__sel = 2U;
+    co_await vlSelfRef.__VdlySched.delay(0x0000000000002710ULL, 
+                                         nullptr, "mux_gatelevel_tb.v", 
+                                         22);
+    VL_WRITEF_NX("%b  | %b |  %b\n",3, '#',2,vlSelfRef.mux_gatelevel_tb__DOT__sel
+                 , '#',4,(IData)(vlSelfRef.mux_gatelevel_tb__DOT__in)
+                 , '#',1,vlSelfRef.mux_gatelevel_tb__DOT__out);
+    vlSelfRef.mux_gatelevel_tb__DOT__sel = 3U;
+    co_await vlSelfRef.__VdlySched.delay(0x0000000000002710ULL, 
+                                         nullptr, "mux_gatelevel_tb.v", 
+                                         23);
+    VL_WRITEF_NX("%b  | %b |  %b\n",3, '#',2,vlSelfRef.mux_gatelevel_tb__DOT__sel
+                 , '#',4,(IData)(vlSelfRef.mux_gatelevel_tb__DOT__in)
+                 , '#',1,vlSelfRef.mux_gatelevel_tb__DOT__out);
+    VL_FINISH_MT("mux_gatelevel_tb.v", 24, "");
+    co_return;
+}
+
+bool Vmux_gatelevel_tb___024root___trigger_anySet__ico(const VlUnpacked<QData/*63:0*/, 1> &in) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___trigger_anySet__ico\n"); );
+    // Locals
+    IData/*31:0*/ n;
+    // Body
+    n = 0U;
+    do {
+        if (in[n]) {
+            return (1U);
+        }
+        n = ((IData)(1U) + n);
+    } while ((1U > n));
+    return (0U);
+}
+
+bool Vmux_gatelevel_tb___024root___trigger_anySet__act(const VlUnpacked<QData/*63:0*/, 1> &in) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___trigger_anySet__act\n"); );
+    // Locals
+    IData/*31:0*/ n;
+    // Body
+    n = 0U;
+    do {
+        if (in[n]) {
+            return (1U);
+        }
+        n = ((IData)(1U) + n);
+    } while ((1U > n));
+    return (0U);
+}
+
+void Vmux_gatelevel_tb___024root___trigger_orInto__act_vec_vec(VlUnpacked<QData/*63:0*/, 1> &out, const VlUnpacked<QData/*63:0*/, 1> &in) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___trigger_orInto__act_vec_vec\n"); );
+    // Locals
+    IData/*31:0*/ n;
+    // Body
+    n = 0U;
+    do {
+        out[n] = (out[n] | in[n]);
+        n = ((IData)(1U) + n);
+    } while ((0U >= n));
+}
+
+void Vmux_gatelevel_tb___024root___trigger_clear__act(VlUnpacked<QData/*63:0*/, 1> &out) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___trigger_clear__act\n"); );
+    // Locals
+    IData/*31:0*/ n;
+    // Body
+    n = 0U;
+    do {
+        out[n] = 0ULL;
+        n = ((IData)(1U) + n);
+    } while ((1U > n));
+}
+
+#ifdef VL_DEBUG
+void Vmux_gatelevel_tb___024root___eval_debug_assertions(Vmux_gatelevel_tb___024root* vlSelf) {
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vmux_gatelevel_tb___024root___eval_debug_assertions\n"); );
+    Vmux_gatelevel_tb__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+}
+#endif  // VL_DEBUG
