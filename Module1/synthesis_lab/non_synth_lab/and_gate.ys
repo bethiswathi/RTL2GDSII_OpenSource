@@ -1,0 +1,9 @@
+read_verilog and_gate_non_synth.v
+hierachy -check -top and_gate_non_synth
+proc; opt; fsm; memory; opt
+techmap; opt
+dfflibmap -liberty /home/lab-user/Desktop/bootcamp-files/Tech-pdks/osu018/osu018_stdcells.lib
+abc -liberty /home/lab-user/Desktop/bootcamp-files/Tech-pdks/osu018/osu018_stdcells.lib
+clean
+show
+write_verilog and_gate_non_synth_netlist.v
