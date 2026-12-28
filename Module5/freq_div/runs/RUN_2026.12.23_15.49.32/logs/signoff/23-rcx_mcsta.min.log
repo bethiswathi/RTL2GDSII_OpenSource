@@ -1,0 +1,275 @@
+OpenSTA 2.4.0 41a51eaf4c Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+define_corners Slowest Typical Fastest
+read_liberty -corner Slowest /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty -corner Fastest /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading netlist '/openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v'…
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 91, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_26.
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 104, module sky130_ef_sc_hd__decap_12 not found. Creating black box for FILLER_0_0_7.
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 106, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_0_27.
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 114, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_0_2_3.
+Reading design constraints file at '/openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/tmp/14-fd.sdc'…
+min_report
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+======================= Slowest Corner ===================================
+
+No paths found.
+
+======================= Typical Corner ===================================
+
+No paths found.
+
+min_report_end
+max_report
+
+===========================================================================
+report_checks -path_delay max (Setup)
+============================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+======================= Slowest Corner ===================================
+
+No paths found.
+
+======================= Typical Corner ===================================
+
+No paths found.
+
+max_report_end
+checks_report
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Fastest Corner ===================================
+
+Startpoint: reset (input port clocked by __VIRTUAL_CLK__)
+Endpoint: _20_ (rising edge-triggered flip-flop)
+Path Group: unconstrained
+Path Type: max
+Corner: Fastest
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          2.00    2.00 v input external delay
+                  0.00    0.00    2.00 v reset (in)
+     1    0.00                           reset (net)
+                  0.00    0.00    2.00 v input2/A (sky130_fd_sc_hd__buf_1)
+                  0.05    0.08    2.08 v input2/X (sky130_fd_sc_hd__buf_1)
+     4    0.01                           net2 (net)
+                  0.05    0.00    2.08 v _09_/A (sky130_fd_sc_hd__nor3_1)
+                  0.11    0.14    2.22 ^ _09_/Y (sky130_fd_sc_hd__nor3_1)
+     1    0.00                           _05_ (net)
+                  0.11    0.00    2.22 ^ _20_/D (sky130_fd_sc_hd__dfxtp_1)
+                                  2.22   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+======================= Slowest Corner ===================================
+
+Startpoint: reset (input port clocked by __VIRTUAL_CLK__)
+Endpoint: _20_ (rising edge-triggered flip-flop)
+Path Group: unconstrained
+Path Type: max
+Corner: Slowest
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          2.00    2.00 v input external delay
+                  0.02    0.01    2.01 v reset (in)
+     1    0.00                           reset (net)
+                  0.02    0.00    2.01 v input2/A (sky130_fd_sc_hd__buf_1)
+                  0.16    0.23    2.24 v input2/X (sky130_fd_sc_hd__buf_1)
+     4    0.01                           net2 (net)
+                  0.16    0.00    2.24 v _09_/A (sky130_fd_sc_hd__nor3_1)
+                  0.27    0.37    2.61 ^ _09_/Y (sky130_fd_sc_hd__nor3_1)
+     1    0.00                           _05_ (net)
+                  0.27    0.00    2.61 ^ _20_/D (sky130_fd_sc_hd__dfxtp_1)
+                                  2.61   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+======================= Typical Corner ===================================
+
+Startpoint: reset (input port clocked by __VIRTUAL_CLK__)
+Endpoint: _20_ (rising edge-triggered flip-flop)
+Path Group: unconstrained
+Path Type: max
+Corner: Typical
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          2.00    2.00 v input external delay
+                  0.01    0.00    2.00 v reset (in)
+     1    0.00                           reset (net)
+                  0.01    0.00    2.00 v input2/A (sky130_fd_sc_hd__buf_1)
+                  0.08    0.12    2.13 v input2/X (sky130_fd_sc_hd__buf_1)
+     4    0.01                           net2 (net)
+                  0.08    0.00    2.13 v _09_/A (sky130_fd_sc_hd__nor3_1)
+                  0.16    0.21    2.33 ^ _09_/Y (sky130_fd_sc_hd__nor3_1)
+     1    0.00                           _05_ (net)
+                  0.16    0.00    2.33 ^ _20_/D (sky130_fd_sc_hd__dfxtp_1)
+                                  2.33   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+======================= Slowest Corner ===================================
+
+No paths found.
+
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Fastest Corner ===================================
+
+
+======================= Slowest Corner ===================================
+
+
+======================= Typical Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 4 unclocked register/latch pins.
+  _17_/CLK
+  _18_/CLK
+  _19_/CLK
+  _20_/CLK
+Warning: There are 5 unconstrained endpoints.
+  clk_out
+  _17_/D
+  _18_/D
+  _19_/D
+  _20_/D
+checks_report_end
+power_report
+
+===========================================================================
+ report_power
+============================================================================
+======================= Fastest Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             2.32e-06   1.09e-06   5.81e-11   3.41e-06  64.4%
+Combinational          7.59e-07   1.13e-06   2.31e-10   1.89e-06  35.6%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.08e-06   2.22e-06   2.89e-10   5.30e-06 100.0%
+                          58.1%      41.9%       0.0%
+
+======================= Slowest Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.62e-06   7.28e-07   5.86e-08   2.40e-06  64.2%
+Combinational          5.61e-07   7.36e-07   4.39e-08   1.34e-06  35.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.18e-06   1.46e-06   1.02e-07   3.74e-06 100.0%
+                          58.2%      39.1%       2.7%
+
+======================= Typical Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             2.02e-06   9.26e-07   3.38e-11   2.95e-06  64.4%
+Combinational          6.78e-07   9.49e-07   1.95e-10   1.63e-06  35.6%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.70e-06   1.88e-06   2.29e-10   4.58e-06 100.0%
+                          59.0%      41.0%       0.0%
+
+power_report_end
+summary_report
+
+===========================================================================
+report_tns
+============================================================================
+tns 0.00
+
+===========================================================================
+report_wns
+============================================================================
+wns 0.00
+
+===========================================================================
+report_worst_slack -max (Setup)
+============================================================================
+worst slack INF
+
+===========================================================================
+report_worst_slack -min (Hold)
+============================================================================
+worst slack INF
+summary_report_end
+[WARNING] Did not save OpenROAD database!
+Writing SDF files for all corners…
+Writing SDF for the Fastest corner to /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_min/fd.Fastest.sdf…
+Writing SDF for the Slowest corner to /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_min/fd.Slowest.sdf…
+Writing SDF for the Typical corner to /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_min/fd.Typical.sdf…
+Writing timing models for all corners…
+Writing timing models for the Fastest corner to /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_min/fd.Fastest.lib…
+Writing timing models for the Slowest corner to /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_min/fd.Slowest.lib…
+Writing timing models for the Typical corner to /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_min/fd.Typical.lib…

@@ -1,0 +1,70 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO fd
+  CLASS BLOCK ;
+  FOREIGN fd ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 34.500 BY 57.120 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 13.020 10.640 14.620 46.480 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 9.720 10.640 11.320 46.480 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 0.090 0.000 0.370 4.000 ;
+    END
+  END clk
+  PIN clk_out
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 3.310 53.120 3.590 57.120 ;
+    END
+  END clk_out
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 30.500 23.840 34.500 24.440 ;
+    END
+  END reset
+  OBS
+      LAYER li1 ;
+        RECT 5.520 10.795 28.980 46.325 ;
+      LAYER met1 ;
+        RECT 0.070 10.640 29.370 46.480 ;
+      LAYER met2 ;
+        RECT 0.100 52.840 3.030 53.120 ;
+        RECT 3.870 52.840 29.350 53.120 ;
+        RECT 0.100 4.280 29.350 52.840 ;
+        RECT 0.650 4.000 29.350 4.280 ;
+      LAYER met3 ;
+        RECT 9.730 24.840 30.500 46.405 ;
+        RECT 9.730 23.440 30.100 24.840 ;
+        RECT 9.730 10.715 30.500 23.440 ;
+  END
+END fd
+END LIBRARY
+

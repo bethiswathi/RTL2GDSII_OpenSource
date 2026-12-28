@@ -1,0 +1,45 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1798041085
+<< obsli1 >>
+rect 1104 2159 5796 9265
+<< obsm1 >>
+rect 14 2128 5874 9296
+<< metal2 >>
+rect 662 10624 718 11424
+rect 18 0 74 800
+<< obsm2 >>
+rect 20 10568 606 10624
+rect 774 10568 5870 10624
+rect 20 856 5870 10568
+rect 130 800 5870 856
+<< metal3 >>
+rect 6100 4768 6900 4888
+<< obsm3 >>
+rect 1946 4968 6100 9281
+rect 1946 4688 6020 4968
+rect 1946 2143 6100 4688
+<< metal4 >>
+rect 1944 2128 2264 9296
+rect 2604 2128 2924 9296
+<< labels >>
+rlabel metal4 s 2604 2128 2924 9296 6 VGND
+port 1 nsew ground bidirectional
+rlabel metal4 s 1944 2128 2264 9296 6 VPWR
+port 2 nsew power bidirectional
+rlabel metal2 s 18 0 74 800 6 clk
+port 3 nsew signal input
+rlabel metal2 s 662 10624 718 11424 6 clk_out
+port 4 nsew signal output
+rlabel metal3 s 6100 4768 6900 4888 6 reset
+port 5 nsew signal input
+<< properties >>
+string FIXED_BBOX 0 0 6900 11424
+string LEFclass BLOCK
+string LEFview TRUE
+string GDS_END 111758
+string GDS_FILE /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/signoff/fd.magic.gds
+string GDS_START 60968
+<< end >>
+

@@ -1,0 +1,158 @@
+OpenSTA 2.4.0 41a51eaf4c Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+define_corners Typical
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading netlist '/openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v'…
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 91, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_26.
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 104, module sky130_ef_sc_hd__decap_12 not found. Creating black box for FILLER_0_0_7.
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 106, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_0_27.
+Warning: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/fd.nl.v line 114, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_0_2_3.
+Reading design constraints file at '/openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/tmp/14-fd.sdc'…
+min_report
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+min_report_end
+max_report
+
+===========================================================================
+report_checks -path_delay max (Setup)
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+max_report_end
+checks_report
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+Startpoint: reset (input port clocked by __VIRTUAL_CLK__)
+Endpoint: _20_ (rising edge-triggered flip-flop)
+Path Group: unconstrained
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          2.00    2.00 v input external delay
+                  0.01    0.00    2.00 v reset (in)
+     1    0.00                           reset (net)
+                  0.01    0.00    2.00 v input2/A (sky130_fd_sc_hd__buf_1)
+                  0.08    0.12    2.13 v input2/X (sky130_fd_sc_hd__buf_1)
+     4    0.01                           net2 (net)
+                  0.08    0.00    2.13 v _09_/A (sky130_fd_sc_hd__nor3_1)
+                  0.16    0.21    2.34 ^ _09_/Y (sky130_fd_sc_hd__nor3_1)
+     1    0.00                           _05_ (net)
+                  0.16    0.00    2.34 ^ _20_/D (sky130_fd_sc_hd__dfxtp_1)
+                                  2.34   data arrival time
+-----------------------------------------------------------------------------
+(Path is unconstrained)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 4 unclocked register/latch pins.
+  _17_/CLK
+  _18_/CLK
+  _19_/CLK
+  _20_/CLK
+Warning: There are 5 unconstrained endpoints.
+  clk_out
+  _17_/D
+  _18_/D
+  _19_/D
+  _20_/D
+checks_report_end
+power_report
+
+===========================================================================
+ report_power
+============================================================================
+======================= Typical Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             2.02e-06   9.52e-07   3.38e-11   2.98e-06  64.2%
+Combinational          6.78e-07   9.84e-07   2.00e-10   1.66e-06  35.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.70e-06   1.94e-06   2.34e-10   4.64e-06 100.0%
+                          58.3%      41.7%       0.0%
+
+power_report_end
+summary_report
+
+===========================================================================
+report_tns
+============================================================================
+tns 0.00
+
+===========================================================================
+report_wns
+============================================================================
+wns 0.00
+
+===========================================================================
+report_worst_slack -max (Setup)
+============================================================================
+worst slack INF
+
+===========================================================================
+report_worst_slack -min (Hold)
+============================================================================
+worst slack INF
+summary_report_end
+[WARNING] Did not save OpenROAD database!
+Writing SDF to '/openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_nom/fd.sdf'…
+Writing timing model to '/openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/results/routing/mca/process_corner_nom/fd.lib'…

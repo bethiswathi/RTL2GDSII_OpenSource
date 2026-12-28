@@ -1,0 +1,20 @@
+
+61. Printing statistics.
+
+=== fd ===
+
+   Number of wires:                 15
+   Number of wire bits:             15
+   Number of public wires:           7
+   Number of public wire bits:       7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 13
+     sky130_fd_sc_hd__a22o_2         1
+     sky130_fd_sc_hd__dfxtp_2        4
+     sky130_fd_sc_hd__inv_2          4
+     sky130_fd_sc_hd__nor3_2         4
+
+   Chip area for module '\fd': 150.144000
+

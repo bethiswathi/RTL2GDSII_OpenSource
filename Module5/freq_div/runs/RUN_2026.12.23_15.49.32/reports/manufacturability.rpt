@@ -1,0 +1,19 @@
+Design Name: fd
+Run Directory: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/logs/signoff/35-fd.lef.lvs.log
+Number of nets: 20                         |Number of nets: 20                         
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/fd/runs/RUN_2026.12.23_15.49.32/logs/signoff/37-arc.log
+Pin violations: 0
+Net violations: 0
