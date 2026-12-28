@@ -1,0 +1,88 @@
+library (top) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1A";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 100.0;
+  nom_voltage                    : 1.60;
+
+  lu_table_template(template_1) {
+    variable_1 : total_output_net_capacitance;
+    index_1 ("0.00050,  0.00164,  0.00535,  0.01750,  0.05725,  0.18729,  0.61265");
+  }
+
+  cell ("top") {
+    pin("clk") {
+      direction : input;
+      capacitance : 0.0628;
+    }
+    pin("reset") {
+      direction : input;
+      capacitance : 0.0040;
+    }
+    pin("uart_rx") {
+      direction : input;
+      capacitance : 0.0039;
+      timing() {
+        related_pin : "clk";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("-2.25613");
+	}
+	fall_constraint(scalar) {
+          values("-2.36128");
+	}
+      }
+      timing() {
+        related_pin : "clk";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("2.43180");
+	}
+	fall_constraint(scalar) {
+          values("2.68343");
+	}
+      }
+    }
+    pin("uart_tx") {
+      direction : output;
+      capacitance : 0.0010;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          values("3.49650,3.50755,3.53523,3.60899,3.83597,4.57156,6.97985");
+	}
+	rise_transition(template_1) {
+          values("0.03264,0.04177,0.07012,0.16401,0.48606,1.54528,4.99386");
+	}
+	cell_fall(template_1) {
+          values("3.04817,3.05809,3.08324,3.14829,3.34167,3.97157,6.02256");
+	}
+	fall_transition(template_1) {
+          values("0.02722,0.03516,0.05879,0.13397,0.39136,1.24024,4.01428");
+	}
+      }
+    }
+  }
+
+}

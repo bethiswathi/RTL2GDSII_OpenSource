@@ -1,0 +1,27 @@
+
+62. Printing statistics.
+
+=== top ===
+
+   Number of wires:              15927
+   Number of wire bits:          20312
+   Number of public wires:         250
+   Number of public wire bits:    4275
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              20029
+     $_ANDNOT_                    3629
+     $_AND_                        343
+     $_MUX_                       7036
+     $_NAND_                       278
+     $_NOR_                        182
+     $_NOT_                        567
+     $_ORNOT_                      219
+     $_OR_                        3367
+     $_XNOR_                       121
+     $_XOR_                        339
+     sky130_fd_sc_hd__dfrtp_2      359
+     sky130_fd_sc_hd__dfstp_2       10
+     sky130_fd_sc_hd__dfxtp_2     3579
+

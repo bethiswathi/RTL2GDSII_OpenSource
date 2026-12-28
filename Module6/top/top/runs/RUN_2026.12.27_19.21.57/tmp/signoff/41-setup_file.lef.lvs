@@ -1,0 +1,1 @@
+lvs {/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/results/signoff/top.spice top} {/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/tmp/signoff/38-top.pnl.v top} /openlane/pdks/sky130A/libs.tech/netgen/sky130A_setup.tcl /openlane/designs/top/runs/RUN_2026.12.27_19.21.57/logs/signoff/41-top.lef.lvs.log -json

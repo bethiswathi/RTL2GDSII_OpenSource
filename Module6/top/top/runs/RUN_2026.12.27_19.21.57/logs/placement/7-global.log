@@ -1,0 +1,139 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO]: Reading ODB at '/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/results/floorplan/top.odb'…
+define_corners Typical
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading design constraints file at '/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/tmp/floorplan/3-initial_fp.sdc'…
+[INFO]: Setting RC values...
+[INFO]: Setting signal min routing layer to: met1 and clock min routing layer to met3. 
+[INFO]: Setting signal max routing layer to: met4 and clock max routing layer to met4. 
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 460 2720
+[INFO GPL-0004] CoreAreaLxLy: 5520 10880
+[INFO GPL-0005] CoreAreaUxUy: 994060 987360
+[INFO GPL-0006] NumInstances: 33686
+[INFO GPL-0007] NumPlaceInstances: 19250
+[INFO GPL-0008] NumFixedInstances: 14436
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 19253
+[INFO GPL-0011] NumPins: 66375
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 1000000 1000000
+[INFO GPL-0014] CoreAreaLxLy: 5520 10880
+[INFO GPL-0015] CoreAreaUxUy: 994060 987360
+[INFO GPL-0016] CoreArea: 965289539200
+[INFO GPL-0017] NonPlaceInstsArea: 19859046400
+[INFO GPL-0018] PlaceInstsArea: 309923491200
+[INFO GPL-0019] Util(%): 32.78
+[INFO GPL-0020] StdInstsArea: 309923491200
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00008488 HPWL: 163985940
+[InitialPlace]  Iter: 2 CG residual: 0.00001548 HPWL: 176437009
+[InitialPlace]  Iter: 3 CG residual: 0.00002165 HPWL: 176685269
+[InitialPlace]  Iter: 4 CG residual: 0.00001061 HPWL: 177248582
+[InitialPlace]  Iter: 5 CG residual: 0.00001469 HPWL: 177038629
+[InitialPlace]  Iter: 6 CG residual: 0.00000938 HPWL: 177402102
+[INFO GPL-0031] FillerInit: NumGCells: 38488
+[INFO GPL-0032] FillerInit: NumGNets: 19253
+[INFO GPL-0033] FillerInit: NumGPins: 66375
+[INFO GPL-0023] TargetDensity: 0.65
+[INFO GPL-0024] AveragePlaceInstArea: 16099921
+[INFO GPL-0025] IdealBinArea: 24769110
+[INFO GPL-0026] IdealBinCnt: 38971
+[INFO GPL-0027] TotalBinArea: 965289539200
+[INFO GPL-0028] BinCnt: 128 128
+[INFO GPL-0029] BinSize: 7723 7629
+[INFO GPL-0030] NumBins: 16384
+[NesterovSolve] Iter: 1 overflow: 0.998491 HPWL: 42279369
+[NesterovSolve] Iter: 10 overflow: 0.996318 HPWL: 35334639
+[NesterovSolve] Iter: 20 overflow: 0.994878 HPWL: 35880077
+[NesterovSolve] Iter: 30 overflow: 0.993526 HPWL: 36331616
+[NesterovSolve] Iter: 40 overflow: 0.99293 HPWL: 36814518
+[NesterovSolve] Iter: 50 overflow: 0.991802 HPWL: 37275163
+[NesterovSolve] Iter: 60 overflow: 0.991881 HPWL: 37670104
+[NesterovSolve] Iter: 70 overflow: 0.991273 HPWL: 37966852
+[NesterovSolve] Iter: 80 overflow: 0.990908 HPWL: 38162412
+[NesterovSolve] Iter: 90 overflow: 0.991035 HPWL: 38287783
+[NesterovSolve] Iter: 100 overflow: 0.991032 HPWL: 38411051
+[NesterovSolve] Iter: 110 overflow: 0.991188 HPWL: 38702536
+[NesterovSolve] Iter: 120 overflow: 0.991101 HPWL: 39422413
+[NesterovSolve] Iter: 130 overflow: 0.990827 HPWL: 40915925
+[NesterovSolve] Iter: 140 overflow: 0.989848 HPWL: 43646235
+[NesterovSolve] Iter: 150 overflow: 0.988466 HPWL: 48104503
+[NesterovSolve] Iter: 160 overflow: 0.987086 HPWL: 54941235
+[NesterovSolve] Iter: 170 overflow: 0.983821 HPWL: 66179317
+[NesterovSolve] Iter: 180 overflow: 0.979466 HPWL: 83391859
+[NesterovSolve] Iter: 190 overflow: 0.974447 HPWL: 104598156
+[NesterovSolve] Iter: 200 overflow: 0.966672 HPWL: 128442536
+[NesterovSolve] Iter: 210 overflow: 0.956671 HPWL: 155962064
+[NesterovSolve] Iter: 220 overflow: 0.942715 HPWL: 188985014
+[NesterovSolve] Iter: 230 overflow: 0.924508 HPWL: 226387591
+[NesterovSolve] Iter: 240 overflow: 0.903753 HPWL: 264491041
+[NesterovSolve] Iter: 250 overflow: 0.877014 HPWL: 305717151
+[NesterovSolve] Iter: 260 overflow: 0.846663 HPWL: 352742929
+[NesterovSolve] Iter: 270 overflow: 0.814907 HPWL: 399247928
+[INFO GPL-0100] worst slack 1.51e-08
+[INFO GPL-0103] Weighted 1924 nets.
+[NesterovSolve] Iter: 280 overflow: 0.779559 HPWL: 437635780
+[NesterovSolve] Iter: 290 overflow: 0.740782 HPWL: 477336671
+[NesterovSolve] Iter: 300 overflow: 0.698304 HPWL: 516800094
+[NesterovSolve] Iter: 310 overflow: 0.652494 HPWL: 554036955
+[INFO GPL-0100] worst slack 1.51e-08
+[INFO GPL-0103] Weighted 1922 nets.
+[NesterovSolve] Iter: 320 overflow: 0.604688 HPWL: 584978044
+[NesterovSolve] Snapshot saved at iter = 320
+[NesterovSolve] Iter: 330 overflow: 0.555788 HPWL: 608093622
+[NesterovSolve] Iter: 340 overflow: 0.507239 HPWL: 634143672
+[INFO GPL-0100] worst slack 1.51e-08
+[INFO GPL-0103] Weighted 1918 nets.
+[NesterovSolve] Iter: 350 overflow: 0.460229 HPWL: 655895549
+[NesterovSolve] Iter: 360 overflow: 0.418373 HPWL: 668646180
+[NesterovSolve] Iter: 370 overflow: 0.374958 HPWL: 675273205
+[NesterovSolve] Iter: 380 overflow: 0.333133 HPWL: 679991029
+[NesterovSolve] Iter: 390 overflow: 0.301555 HPWL: 679358822
+[INFO GPL-0100] worst slack 1.51e-08
+[INFO GPL-0103] Weighted 1924 nets.
+[NesterovSolve] Iter: 400 overflow: 0.267587 HPWL: 682728171
+[NesterovSolve] Iter: 410 overflow: 0.236859 HPWL: 682913231
+[NesterovSolve] Iter: 420 overflow: 0.207672 HPWL: 684711526
+[INFO GPL-0100] worst slack 1.51e-08
+[INFO GPL-0103] Weighted 1921 nets.
+[INFO GPL-0075] Routability numCall: 1 inflationIterCnt: 1 bloatIterCnt: 0
+[INFO GPL-0036] TileLxLy: 0 0
+[INFO GPL-0037] TileSize: 6900 6900
+[INFO GPL-0038] TileCnt: 144 144
+[INFO GPL-0039] numRoutingLayers: 6
+[INFO GPL-0040] NumTiles: 20736
+[INFO GPL-0063] TotalRouteOverflowH2: 0.20000004768371582
+[INFO GPL-0064] TotalRouteOverflowV2: 0.0
+[INFO GPL-0065] OverflowTileCnt2: 2
+[INFO GPL-0066] 0.5%RC: 1.000990099245959
+[INFO GPL-0067] 1.0%RC: 1.0004950496229794
+[INFO GPL-0068] 2.0%RC: 0.9903465323518998
+[INFO GPL-0069] 5.0%RC: 0.9245170863504868
+[INFO GPL-0070] 0.5rcK: 1.0
+[INFO GPL-0071] 1.0rcK: 1.0
+[INFO GPL-0072] 2.0rcK: 0.0
+[INFO GPL-0073] 5.0rcK: 0.0
+[INFO GPL-0074] FinalRC: 1.0007426
+[NesterovSolve] Iter: 430 overflow: 0.178378 HPWL: 685835853
+[NesterovSolve] Iter: 440 overflow: 0.153905 HPWL: 686208126
+[INFO GPL-0100] worst slack 1.51e-08
+[INFO GPL-0103] Weighted 1924 nets.
+[NesterovSolve] Iter: 450 overflow: 0.132984 HPWL: 686665458
+[NesterovSolve] Iter: 460 overflow: 0.113267 HPWL: 687327035
+[NesterovSolve] Iter: 470 overflow: 0.0989883 HPWL: 688744605
+[NesterovSolve] Finished with Overflow: 0.098988
+Setting global connections for newly added cells…
+Writing OpenROAD database to '/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/tmp/placement/7-global.odb'…
+Writing netlist to '/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/tmp/placement/7-global.nl.v'…
+Writing powered netlist to '/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/tmp/placement/7-global.pnl.v'…
+Writing layout to '/openlane/designs/top/runs/RUN_2026.12.27_19.21.57/tmp/placement/7-global.def'…
