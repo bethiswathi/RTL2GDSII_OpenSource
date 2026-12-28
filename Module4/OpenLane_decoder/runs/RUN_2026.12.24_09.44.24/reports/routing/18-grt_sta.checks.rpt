@@ -1,0 +1,136 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+Startpoint: in[0] (input port clocked by __VIRTUAL_CLK__)
+Endpoint: out[12] (output port clocked by __VIRTUAL_CLK__)
+Path Group: __VIRTUAL_CLK__
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 v input external delay
+                  0.01    0.00    2.00 v in[0] (in)
+     1    0.00                           in[0] (net)
+                  0.01    0.00    2.00 v input1/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+                  0.07    0.16    2.16 v input1/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+     7    0.01                           net1 (net)
+                  0.07    0.00    2.16 v _18_/A (sky130_fd_sc_hd__buf_2)
+                  0.06    0.17    2.33 v _18_/X (sky130_fd_sc_hd__buf_2)
+    10    0.02                           _03_ (net)
+                  0.06    0.00    2.33 v _37_/B_N (sky130_fd_sc_hd__and4bb_1)
+                  0.05    0.27    2.60 ^ _37_/X (sky130_fd_sc_hd__and4bb_1)
+     1    0.00                           _11_ (net)
+                  0.05    0.00    2.60 ^ _38_/A (sky130_fd_sc_hd__clkbuf_1)
+                  0.04    0.08    2.68 ^ _38_/X (sky130_fd_sc_hd__clkbuf_1)
+     1    0.00                           net8 (net)
+                  0.04    0.00    2.68 ^ output8/A (sky130_fd_sc_hd__clkbuf_4)
+                  0.11    0.19    2.87 ^ output8/X (sky130_fd_sc_hd__clkbuf_4)
+     1    0.03                           out[12] (net)
+                  0.11    0.00    2.87 ^ out[12] (out)
+                                  2.87   data arrival time
+
+                  0.00   10.00   10.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.25    9.75   clock uncertainty
+                          0.00    9.75   clock reconvergence pessimism
+                         -2.00    7.75   output external delay
+                                  7.75   data required time
+-----------------------------------------------------------------------------
+                                  7.75   data required time
+                                 -2.87   data arrival time
+-----------------------------------------------------------------------------
+                                  4.88   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 55 unannotated drivers.
+ in[0]
+ in[1]
+ in[2]
+ in[3]
+ _15_/X
+ _16_/X
+ _17_/X
+ _18_/X
+ _19_/Y
+ _20_/Y
+ _21_/X
+ _22_/X
+ _23_/Y
+ _24_/X
+ _25_/X
+ _26_/X
+ _27_/X
+ _28_/X
+ _29_/X
+ _30_/Y
+ _31_/X
+ _32_/X
+ _33_/X
+ _34_/X
+ _35_/X
+ _36_/X
+ _37_/X
+ _38_/X
+ _39_/X
+ _40_/X
+ _41_/X
+ _42_/X
+ _43_/X
+ _44_/X
+ _45_/Y
+ input1/X
+ input2/X
+ input3/X
+ input4/X
+ output10/X
+ output11/X
+ output12/X
+ output13/X
+ output14/X
+ output15/X
+ output16/X
+ output17/X
+ output18/X
+ output19/X
+ output20/X
+ output5/X
+ output6/X
+ output7/X
+ output8/X
+ output9/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

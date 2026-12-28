@@ -1,0 +1,19 @@
+Design Name: decoder
+Run Directory: /openlane/designs/decoder/runs/RUN_2026.12.24_09.44.24
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/decoder/runs/RUN_2026.12.24_09.44.24/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/decoder/runs/RUN_2026.12.24_09.44.24/logs/signoff/35-decoder.lef.lvs.log
+Number of nets: 57                         |Number of nets: 57                         
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/decoder/runs/RUN_2026.12.24_09.44.24/logs/signoff/37-arc.log
+Pin violations: 0
+Net violations: 0

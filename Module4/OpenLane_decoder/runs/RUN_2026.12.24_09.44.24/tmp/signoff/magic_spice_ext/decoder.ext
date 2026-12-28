@@ -1,0 +1,923 @@
+timestamp 1798105650
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_sc_hd__fill_2 FILLER_0_0_9 1 0 1932 0 1 2176
+use sky130_fd_sc_hd__fill_2 FILLER_0_1_11 1 0 2116 0 -1 3264
+use sky130_fd_sc_hd__fill_2 FILLER_0_1_3 1 0 1380 0 -1 3264
+use sky130_fd_sc_hd__decap_3 PHY_0 1 0 1104 0 1 2176
+use sky130_fd_sc_hd__decap_3 PHY_2 1 0 1104 0 -1 3264
+use sky130_fd_sc_hd__nor4b_1 _23_ 1 0 2116 0 1 2176
+use sky130_fd_sc_hd__clkbuf_4 output12 -1 0 2116 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_4 output15 -1 0 1932 0 1 2176
+use sky130_fd_sc_hd__fill_1 FILLER_0_1_22 1 0 3128 0 -1 3264
+use sky130_fd_sc_hd__buf_2 _15_ 1 0 3220 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_1 _25_ -1 0 2576 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_2 input4 -1 0 3128 0 1 2176
+use sky130_fd_sc_hd__clkbuf_4 output13 -1 0 3128 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_4 output6 -1 0 3680 0 1 2176
+use sky130_fd_sc_hd__fill_1 FILLER_0_0_35 1 0 4324 0 1 2176
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_26 1 0 3680 0 1 2176
+use sky130_fd_sc_hd__nor4b_1 _19_ 1 0 4508 0 -1 3264
+use sky130_fd_sc_hd__and4bb_1 _21_ -1 0 4508 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_4 output11 1 0 4416 0 1 2176
+use sky130_fd_sc_hd__clkbuf_4 output9 1 0 3772 0 1 2176
+use sky130_fd_sc_hd__fill_1 FILLER_0_1_47 1 0 5428 0 -1 3264
+use sky130_fd_sc_hd__decap_3 PHY_1 -1 0 5796 0 1 2176
+use sky130_fd_sc_hd__decap_3 PHY_3 -1 0 5796 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_1 _36_ 1 0 5152 0 -1 3264
+use sky130_fd_sc_hd__clkbuf_4 output17 1 0 4968 0 1 2176
+use sky130_fd_sc_hd__fill_1 FILLER_0_2_3 1 0 1380 0 1 3264
+use sky130_fd_sc_hd__decap_3 PHY_4 1 0 1104 0 1 3264
+use sky130_fd_sc_hd__and4b_1 _35_ 1 0 2116 0 1 3264
+use sky130_fd_sc_hd__and4_1 _43_ 1 0 1472 0 1 3264
+use sky130_fd_sc_hd__fill_1 FILLER_0_2_19 1 0 2852 0 1 3264
+use sky130_fd_sc_hd__fill_2 FILLER_0_2_23 1 0 3220 0 1 3264
+use sky130_fd_sc_hd__clkbuf_1 _27_ -1 0 3220 0 1 3264
+use sky130_fd_sc_hd__clkbuf_1 _42_ 1 0 3404 0 1 3264
+use sky130_fd_sc_hd__fill_1 FILLER_0_2_37 1 0 4508 0 1 3264
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_27 1 0 3680 0 1 3264
+use sky130_fd_sc_hd__and4b_1 _28_ -1 0 4508 0 1 3264
+use sky130_fd_sc_hd__dlymetal6s2s_1 input1 -1 0 5520 0 1 3264
+use sky130_fd_sc_hd__decap_3 PHY_5 -1 0 5796 0 1 3264
+use sky130_ef_sc_hd__decap_12 FILLER_0_3_3 1 0 1380 0 -1 4352
+use sky130_fd_sc_hd__decap_3 PHY_6 1 0 1104 0 -1 4352
+use sky130_ef_sc_hd__decap_12 FILLER_0_3_15 1 0 2484 0 -1 4352
+use sky130_fd_sc_hd__decap_8 FILLER_0_3_27 1 0 3588 0 -1 4352
+use sky130_fd_sc_hd__decap_6 FILLER_0_3_38 1 0 4600 0 -1 4352
+use sky130_fd_sc_hd__clkbuf_1 _32_ -1 0 4600 0 -1 4352
+use sky130_fd_sc_hd__decap_3 PHY_7 -1 0 5796 0 -1 4352
+use sky130_fd_sc_hd__buf_2 _18_ 1 0 5152 0 -1 4352
+use sky130_fd_sc_hd__decap_6 FILLER_0_4_3 1 0 1380 0 1 4352
+use sky130_fd_sc_hd__fill_1 FILLER_0_4_9 1 0 1932 0 1 4352
+use sky130_fd_sc_hd__decap_3 PHY_8 1 0 1104 0 1 4352
+use sky130_fd_sc_hd__nor4_1 _45_ -1 0 2484 0 1 4352
+use sky130_ef_sc_hd__decap_12 FILLER_0_4_15 1 0 2484 0 1 4352
+use sky130_fd_sc_hd__fill_1 FILLER_0_4_27 1 0 3588 0 1 4352
+use sky130_ef_sc_hd__decap_12 FILLER_0_4_29 1 0 3772 0 1 4352
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_28 1 0 3680 0 1 4352
+use sky130_fd_sc_hd__decap_4 FILLER_0_4_44 1 0 5152 0 1 4352
+use sky130_fd_sc_hd__decap_3 PHY_9 -1 0 5796 0 1 4352
+use sky130_fd_sc_hd__clkbuf_1 _38_ 1 0 4876 0 1 4352
+use sky130_fd_sc_hd__decap_4 FILLER_0_5_3 1 0 1380 0 -1 5440
+use sky130_fd_sc_hd__decap_3 PHY_10 1 0 1104 0 -1 5440
+use sky130_fd_sc_hd__and4b_1 _39_ 1 0 1748 0 -1 5440
+use sky130_fd_sc_hd__decap_4 FILLER_0_5_15 1 0 2484 0 -1 5440
+use sky130_fd_sc_hd__and4bb_1 _37_ 1 0 2852 0 -1 5440
+use sky130_fd_sc_hd__decap_8 FILLER_0_5_32 1 0 4048 0 -1 5440
+use sky130_fd_sc_hd__clkbuf_1 _40_ -1 0 4048 0 -1 5440
+use sky130_fd_sc_hd__fill_2 FILLER_0_5_40 1 0 4784 0 -1 5440
+use sky130_fd_sc_hd__decap_3 PHY_11 -1 0 5796 0 -1 5440
+use sky130_fd_sc_hd__clkbuf_4 output20 1 0 4968 0 -1 5440
+use sky130_ef_sc_hd__decap_12 FILLER_0_6_9 1 0 1932 0 1 5440
+use sky130_fd_sc_hd__fill_2 FILLER_0_7_3 1 0 1380 0 -1 6528
+use sky130_ef_sc_hd__decap_12 FILLER_0_7_8 1 0 1840 0 -1 6528
+use sky130_fd_sc_hd__decap_3 PHY_12 1 0 1104 0 1 5440
+use sky130_fd_sc_hd__decap_3 PHY_14 1 0 1104 0 -1 6528
+use sky130_fd_sc_hd__clkbuf_1 _29_ 1 0 1564 0 -1 6528
+use sky130_fd_sc_hd__clkbuf_4 output18 -1 0 1932 0 1 5440
+use sky130_fd_sc_hd__decap_6 FILLER_0_6_21 1 0 3036 0 1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_0_7_20 1 0 2944 0 -1 6528
+use sky130_fd_sc_hd__buf_2 _16_ 1 0 3220 0 -1 6528
+use sky130_fd_sc_hd__fill_1 FILLER_0_6_27 1 0 3588 0 1 5440
+use sky130_fd_sc_hd__decap_6 FILLER_0_6_29 1 0 3772 0 1 5440
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_29 1 0 3680 0 1 5440
+use sky130_fd_sc_hd__and4bb_1 _26_ -1 0 5244 0 1 5440
+use sky130_fd_sc_hd__and4bb_1 _33_ 1 0 3588 0 -1 6528
+use sky130_fd_sc_hd__clkbuf_1 _44_ 1 0 4508 0 -1 6528
+use sky130_fd_sc_hd__decap_8 FILLER_0_7_40 1 0 4784 0 -1 6528
+use sky130_fd_sc_hd__decap_3 PHY_13 -1 0 5796 0 1 5440
+use sky130_fd_sc_hd__decap_3 PHY_15 -1 0 5796 0 -1 6528
+use sky130_fd_sc_hd__clkbuf_1 _34_ 1 0 5244 0 1 5440
+use sky130_ef_sc_hd__decap_12 FILLER_0_8_9 1 0 1932 0 1 6528
+use sky130_fd_sc_hd__decap_3 PHY_16 1 0 1104 0 1 6528
+use sky130_fd_sc_hd__clkbuf_4 output7 -1 0 1932 0 1 6528
+use sky130_fd_sc_hd__decap_6 FILLER_0_8_21 1 0 3036 0 1 6528
+use sky130_fd_sc_hd__fill_1 FILLER_0_8_27 1 0 3588 0 1 6528
+use sky130_ef_sc_hd__decap_12 FILLER_0_8_29 1 0 3772 0 1 6528
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_30 1 0 3680 0 1 6528
+use sky130_fd_sc_hd__decap_6 FILLER_0_8_41 1 0 4876 0 1 6528
+use sky130_fd_sc_hd__fill_1 FILLER_0_8_47 1 0 5428 0 1 6528
+use sky130_fd_sc_hd__decap_3 PHY_17 -1 0 5796 0 1 6528
+use sky130_fd_sc_hd__decap_4 FILLER_0_9_3 1 0 1380 0 -1 7616
+use sky130_fd_sc_hd__fill_1 FILLER_0_9_7 1 0 1748 0 -1 7616
+use sky130_fd_sc_hd__decap_3 PHY_18 1 0 1104 0 -1 7616
+use sky130_fd_sc_hd__nor4b_1 _30_ 1 0 1840 0 -1 7616
+use sky130_ef_sc_hd__decap_12 FILLER_0_9_15 1 0 2484 0 -1 7616
+use sky130_ef_sc_hd__decap_12 FILLER_0_9_27 1 0 3588 0 -1 7616
+use sky130_fd_sc_hd__decap_8 FILLER_0_9_39 1 0 4692 0 -1 7616
+use sky130_fd_sc_hd__fill_1 FILLER_0_9_47 1 0 5428 0 -1 7616
+use sky130_fd_sc_hd__decap_3 PHY_19 -1 0 5796 0 -1 7616
+use sky130_fd_sc_hd__decap_3 FILLER_0_10_3 1 0 1380 0 1 7616
+use sky130_fd_sc_hd__decap_3 PHY_20 1 0 1104 0 1 7616
+use sky130_fd_sc_hd__and4bb_1 _24_ 1 0 1656 0 1 7616
+use sky130_fd_sc_hd__fill_2 FILLER_0_10_16 1 0 2576 0 1 7616
+use sky130_fd_sc_hd__and4bb_1 _31_ 1 0 2760 0 1 7616
+use sky130_fd_sc_hd__decap_6 FILLER_0_10_29 1 0 3772 0 1 7616
+use sky130_fd_sc_hd__fill_1 FILLER_0_10_35 1 0 4324 0 1 7616
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_31 1 0 3680 0 1 7616
+use sky130_fd_sc_hd__buf_2 _17_ 1 0 4416 0 1 7616
+use sky130_fd_sc_hd__fill_2 FILLER_0_10_40 1 0 4784 0 1 7616
+use sky130_fd_sc_hd__decap_3 PHY_21 -1 0 5796 0 1 7616
+use sky130_fd_sc_hd__clkbuf_4 output14 1 0 4968 0 1 7616
+use sky130_fd_sc_hd__decap_4 FILLER_0_11_9 1 0 1932 0 -1 8704
+use sky130_fd_sc_hd__decap_3 PHY_22 1 0 1104 0 -1 8704
+use sky130_fd_sc_hd__clkbuf_4 output19 -1 0 1932 0 -1 8704
+use sky130_fd_sc_hd__clkbuf_1 _22_ -1 0 2576 0 -1 8704
+use sky130_fd_sc_hd__and4b_1 _41_ 1 0 2576 0 -1 8704
+use sky130_fd_sc_hd__clkbuf_2 input3 1 0 3312 0 -1 8704
+use sky130_fd_sc_hd__decap_6 FILLER_0_11_28 1 0 3680 0 -1 8704
+use sky130_fd_sc_hd__clkbuf_4 output16 1 0 4232 0 -1 8704
+use sky130_fd_sc_hd__fill_2 FILLER_0_11_46 1 0 5336 0 -1 8704
+use sky130_fd_sc_hd__decap_3 PHY_23 -1 0 5796 0 -1 8704
+use sky130_fd_sc_hd__clkbuf_4 output5 1 0 4784 0 -1 8704
+use sky130_fd_sc_hd__decap_4 FILLER_0_12_3 1 0 1380 0 1 8704
+use sky130_fd_sc_hd__decap_3 PHY_24 1 0 1104 0 1 8704
+use sky130_fd_sc_hd__clkbuf_4 output8 -1 0 2300 0 1 8704
+use sky130_fd_sc_hd__fill_2 FILLER_0_12_19 1 0 2852 0 1 8704
+use sky130_fd_sc_hd__nor4b_1 _20_ 1 0 3036 0 1 8704
+use sky130_fd_sc_hd__clkbuf_4 output10 -1 0 2852 0 1 8704
+use sky130_ef_sc_hd__decap_12 FILLER_0_12_29 1 0 3772 0 1 8704
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_32 1 0 3680 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_0_12_41 1 0 4876 0 1 8704
+use sky130_fd_sc_hd__decap_3 PHY_25 -1 0 5796 0 1 8704
+use sky130_fd_sc_hd__clkbuf_2 input2 -1 0 5520 0 1 8704
+port "VGND" 0 2604 2128 2924 9296 m4
+port "VPWR" 1 1944 2128 2264 9296 m4
+port "out[6]" 18 5170 0 5226 800 m2
+port "out[15]" 12 6100 8 6900 128 m3
+port "out[13]" 10 18 0 74 800 m2
+port "in[3]" 5 3238 0 3294 800 m2
+port "out[10]" 7 6100 2048 6900 2168 m3
+port "out[4]" 16 0 3408 800 3528 m3
+port "out[1]" 13 1306 0 1362 800 m2
+port "out[2]" 14 0 1368 800 1488 m3
+port "in[0]" 2 6100 3408 6900 3528 m3
+port "out[9]" 21 6100 5448 6900 5568 m3
+port "out[7]" 19 0 5448 800 5568 m3
+port "out[11]" 8 0 7488 800 7608 m3
+port "out[3]" 15 6100 7488 6900 7608 m3
+port "out[5]" 17 5170 10624 5226 11424 m2
+port "in[2]" 4 3238 10624 3294 11424 m2
+port "out[8]" 20 0 8848 800 8968 m3
+port "out[0]" 6 6100 9528 6900 9648 m3
+port "in[1]" 3 6458 10624 6514 11424 m2
+port "out[14]" 11 0 10888 800 11008 m3
+port "out[12]" 9 1306 10624 1362 11424 m2
+node "VGND" 0 0 2604 2128 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VPWR" 0 0 1944 2128 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[6]" 0 0 5170 0 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[15]" 0 0 6100 8 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[13]" 0 0 18 0 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in[3]" 0 0 3238 0 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net15" 0 0 1777 2329 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[10]" 0 0 6100 2048 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[4]" 0 0 0 3408 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[1]" 0 0 1306 0 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net12" 0 0 1961 3009 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[2]" 0 0 0 1368 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in[0]" 0 0 6100 3408 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net17" 0 0 3157 3621 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_10_" 0 0 2789 3621 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net9" 0 0 3893 2397 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_11_" 0 0 3709 4981 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net20" 0 0 4537 4233 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_12_" 0 0 2421 5049 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[9]" 0 0 6100 5448 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net6" 0 0 3525 2397 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_06_" 0 0 2973 3485 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[7]" 0 0 0 5448 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net11" 0 0 4537 2397 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_09_" 0 0 4445 6069 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net18" 0 0 1593 6069 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_14_" 0 0 2053 3689 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_07_" 0 0 1777 6273 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net7" 0 0 1777 6681 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[11]" 0 0 0 7488 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[3]" 0 0 6100 7488 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_08_" 0 0 3617 7701 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_05_" 0 0 2329 3009 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net1" 0 0 1777 3417 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net3" 0 0 1869 3485 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_13_" 0 0 3249 8245 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net14" 0 0 2513 8313 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net4" 0 0 2262 5253 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net5" 0 0 2329 4437 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net16" 0 0 2513 3145 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_04_" 0 0 2329 8449 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net19" 0 0 1777 8449 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[5]" 0 0 5170 10624 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in[2]" 0 0 3238 10624 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[8]" 0 0 0 8848 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[0]" 0 0 6100 9528 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net2" 0 0 2513 3349 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net10" 0 0 2697 8857 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net8" 0 0 2145 8857 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in[1]" 0 0 6458 10624 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_01_" 0 0 1685 3349 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_00_" 0 0 1501 3621 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_02_" 0 0 2053 7293 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "_03_" 0 0 2145 7361 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net13" 0 0 2973 3077 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[14]" 0 0 0 10888 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out[12]" 0 0 1306 10624 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input2/VNB" "input2/VGND" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input2/VGND" "PHY_25/VNB"
+merge "PHY_25/VNB" "PHY_25/VGND"
+merge "PHY_25/VGND" "FILLER_0_12_41/VNB"
+merge "FILLER_0_12_41/VNB" "FILLER_0_12_41/VGND"
+merge "FILLER_0_12_41/VGND" "output5/VGND"
+merge "output5/VGND" "PHY_23/VGND"
+merge "PHY_23/VGND" "FILLER_0_11_46/VGND"
+merge "FILLER_0_11_46/VGND" "output16/VGND"
+merge "output16/VGND" "TAP_32/VGND"
+merge "TAP_32/VGND" "FILLER_0_12_29/VNB"
+merge "FILLER_0_12_29/VNB" "FILLER_0_12_29/VGND"
+merge "FILLER_0_12_29/VGND" "_20_/VNB"
+merge "_20_/VNB" "_20_/VGND"
+merge "_20_/VGND" "FILLER_0_12_19/VNB"
+merge "FILLER_0_12_19/VNB" "FILLER_0_12_19/VGND"
+merge "FILLER_0_12_19/VGND" "FILLER_0_11_28/VGND"
+merge "FILLER_0_11_28/VGND" "input3/VGND"
+merge "input3/VGND" "output10/VNB"
+merge "output10/VNB" "output10/VGND"
+merge "output10/VGND" "output8/VNB"
+merge "output8/VNB" "output8/VGND"
+merge "output8/VGND" "_41_/VGND"
+merge "_41_/VGND" "_22_/VGND"
+merge "_22_/VGND" "FILLER_0_11_9/VGND"
+merge "FILLER_0_11_9/VGND" "PHY_24/VNB"
+merge "PHY_24/VNB" "PHY_24/VGND"
+merge "PHY_24/VGND" "FILLER_0_12_3/VNB"
+merge "FILLER_0_12_3/VNB" "FILLER_0_12_3/VGND"
+merge "FILLER_0_12_3/VGND" "output19/VGND"
+merge "output19/VGND" "PHY_22/VGND"
+merge "PHY_22/VGND" "output5/VNB"
+merge "output5/VNB" "PHY_23/VNB"
+merge "PHY_23/VNB" "FILLER_0_11_46/VNB"
+merge "FILLER_0_11_46/VNB" "output14/VNB"
+merge "output14/VNB" "output14/VGND"
+merge "output14/VGND" "PHY_21/VNB"
+merge "PHY_21/VNB" "PHY_21/VGND"
+merge "PHY_21/VGND" "FILLER_0_10_40/VNB"
+merge "FILLER_0_10_40/VNB" "FILLER_0_10_40/VGND"
+merge "FILLER_0_10_40/VGND" "_17_/VNB"
+merge "_17_/VNB" "_17_/VGND"
+merge "_17_/VGND" "FILLER_0_10_35/VNB"
+merge "FILLER_0_10_35/VNB" "FILLER_0_10_35/VGND"
+merge "FILLER_0_10_35/VGND" "PHY_19/VNB"
+merge "PHY_19/VNB" "PHY_19/VGND"
+merge "PHY_19/VGND" "FILLER_0_9_47/VNB"
+merge "FILLER_0_9_47/VNB" "FILLER_0_9_47/VGND"
+merge "FILLER_0_9_47/VGND" "FILLER_0_9_39/VNB"
+merge "FILLER_0_9_39/VNB" "FILLER_0_9_39/VGND"
+merge "FILLER_0_9_39/VGND" "output16/VNB"
+merge "output16/VNB" "FILLER_0_11_28/VNB"
+merge "FILLER_0_11_28/VNB" "input3/VNB"
+merge "input3/VNB" "TAP_31/VGND"
+merge "TAP_31/VGND" "FILLER_0_10_29/VNB"
+merge "FILLER_0_10_29/VNB" "FILLER_0_10_29/VGND"
+merge "FILLER_0_10_29/VGND" "FILLER_0_9_27/VNB"
+merge "FILLER_0_9_27/VNB" "FILLER_0_9_27/VGND"
+merge "FILLER_0_9_27/VGND" "_41_/VNB"
+merge "_41_/VNB" "_22_/VNB"
+merge "_22_/VNB" "FILLER_0_11_9/VNB"
+merge "FILLER_0_11_9/VNB" "_31_/VNB"
+merge "_31_/VNB" "_31_/VGND"
+merge "_31_/VGND" "FILLER_0_10_16/VNB"
+merge "FILLER_0_10_16/VNB" "FILLER_0_10_16/VGND"
+merge "FILLER_0_10_16/VGND" "_24_/VNB"
+merge "_24_/VNB" "_24_/VGND"
+merge "_24_/VGND" "FILLER_0_9_15/VNB"
+merge "FILLER_0_9_15/VNB" "FILLER_0_9_15/VGND"
+merge "FILLER_0_9_15/VGND" "_30_/VNB"
+merge "_30_/VNB" "_30_/VGND"
+merge "_30_/VGND" "FILLER_0_9_7/VNB"
+merge "FILLER_0_9_7/VNB" "FILLER_0_9_7/VGND"
+merge "FILLER_0_9_7/VGND" "output19/VNB"
+merge "output19/VNB" "PHY_22/VNB"
+merge "PHY_22/VNB" "PHY_20/VNB"
+merge "PHY_20/VNB" "PHY_20/VGND"
+merge "PHY_20/VGND" "FILLER_0_10_3/VNB"
+merge "FILLER_0_10_3/VNB" "FILLER_0_10_3/VGND"
+merge "FILLER_0_10_3/VGND" "PHY_18/VNB"
+merge "PHY_18/VNB" "PHY_18/VGND"
+merge "PHY_18/VGND" "FILLER_0_9_3/VNB"
+merge "FILLER_0_9_3/VNB" "FILLER_0_9_3/VGND"
+merge "FILLER_0_9_3/VGND" "PHY_17/VNB"
+merge "PHY_17/VNB" "PHY_17/VGND"
+merge "PHY_17/VGND" "FILLER_0_8_47/VNB"
+merge "FILLER_0_8_47/VNB" "FILLER_0_8_47/VGND"
+merge "FILLER_0_8_47/VGND" "FILLER_0_8_41/VNB"
+merge "FILLER_0_8_41/VNB" "FILLER_0_8_41/VGND"
+merge "FILLER_0_8_41/VGND" "PHY_15/VNB"
+merge "PHY_15/VNB" "PHY_15/VGND"
+merge "PHY_15/VGND" "FILLER_0_7_40/VNB"
+merge "FILLER_0_7_40/VNB" "FILLER_0_7_40/VGND"
+merge "FILLER_0_7_40/VGND" "_44_/VNB"
+merge "_44_/VNB" "_44_/VGND"
+merge "_44_/VGND" "TAP_30/VGND"
+merge "TAP_30/VGND" "FILLER_0_8_29/VNB"
+merge "FILLER_0_8_29/VNB" "FILLER_0_8_29/VGND"
+merge "FILLER_0_8_29/VGND" "FILLER_0_8_27/VNB"
+merge "FILLER_0_8_27/VNB" "FILLER_0_8_27/VGND"
+merge "FILLER_0_8_27/VGND" "FILLER_0_8_21/VNB"
+merge "FILLER_0_8_21/VNB" "FILLER_0_8_21/VGND"
+merge "FILLER_0_8_21/VGND" "_33_/VNB"
+merge "_33_/VNB" "_33_/VGND"
+merge "_33_/VGND" "_16_/VNB"
+merge "_16_/VNB" "_16_/VGND"
+merge "_16_/VGND" "FILLER_0_7_20/VNB"
+merge "FILLER_0_7_20/VNB" "FILLER_0_7_20/VGND"
+merge "FILLER_0_7_20/VGND" "FILLER_0_8_9/VNB"
+merge "FILLER_0_8_9/VNB" "FILLER_0_8_9/VGND"
+merge "FILLER_0_8_9/VGND" "_29_/VNB"
+merge "_29_/VNB" "_29_/VGND"
+merge "_29_/VGND" "FILLER_0_7_8/VNB"
+merge "FILLER_0_7_8/VNB" "FILLER_0_7_8/VGND"
+merge "FILLER_0_7_8/VGND" "output7/VNB"
+merge "output7/VNB" "output7/VGND"
+merge "output7/VGND" "PHY_16/VNB"
+merge "PHY_16/VNB" "PHY_16/VGND"
+merge "PHY_16/VGND" "PHY_14/VNB"
+merge "PHY_14/VNB" "PHY_14/VGND"
+merge "PHY_14/VGND" "FILLER_0_7_3/VNB"
+merge "FILLER_0_7_3/VNB" "FILLER_0_7_3/VGND"
+merge "FILLER_0_7_3/VGND" "_34_/VNB"
+merge "_34_/VNB" "_34_/VGND"
+merge "_34_/VGND" "PHY_13/VNB"
+merge "PHY_13/VNB" "PHY_13/VGND"
+merge "PHY_13/VGND" "_26_/VNB"
+merge "_26_/VNB" "_26_/VGND"
+merge "_26_/VGND" "output20/VNB"
+merge "output20/VNB" "output20/VGND"
+merge "output20/VGND" "PHY_11/VNB"
+merge "PHY_11/VNB" "PHY_11/VGND"
+merge "PHY_11/VGND" "FILLER_0_5_40/VNB"
+merge "FILLER_0_5_40/VNB" "FILLER_0_5_40/VGND"
+merge "FILLER_0_5_40/VGND" "_38_/VNB"
+merge "_38_/VNB" "_38_/VGND"
+merge "_38_/VGND" "PHY_9/VNB"
+merge "PHY_9/VNB" "PHY_9/VGND"
+merge "PHY_9/VGND" "FILLER_0_4_44/VNB"
+merge "FILLER_0_4_44/VNB" "FILLER_0_4_44/VGND"
+merge "FILLER_0_4_44/VGND" "_18_/VGND"
+merge "_18_/VGND" "PHY_7/VGND"
+merge "PHY_7/VGND" "_32_/VGND"
+merge "_32_/VGND" "FILLER_0_3_38/VGND"
+merge "FILLER_0_3_38/VGND" "TAP_29/VGND"
+merge "TAP_29/VGND" "FILLER_0_6_29/VNB"
+merge "FILLER_0_6_29/VNB" "FILLER_0_6_29/VGND"
+merge "FILLER_0_6_29/VGND" "FILLER_0_6_27/VNB"
+merge "FILLER_0_6_27/VNB" "FILLER_0_6_27/VGND"
+merge "FILLER_0_6_27/VGND" "FILLER_0_6_21/VNB"
+merge "FILLER_0_6_21/VNB" "FILLER_0_6_21/VGND"
+merge "FILLER_0_6_21/VGND" "_40_/VNB"
+merge "_40_/VNB" "_40_/VGND"
+merge "_40_/VGND" "FILLER_0_5_32/VNB"
+merge "FILLER_0_5_32/VNB" "FILLER_0_5_32/VGND"
+merge "FILLER_0_5_32/VGND" "_37_/VNB"
+merge "_37_/VNB" "_37_/VGND"
+merge "_37_/VGND" "TAP_28/VGND"
+merge "TAP_28/VGND" "FILLER_0_4_29/VNB"
+merge "FILLER_0_4_29/VNB" "FILLER_0_4_29/VGND"
+merge "FILLER_0_4_29/VGND" "FILLER_0_4_27/VNB"
+merge "FILLER_0_4_27/VNB" "FILLER_0_4_27/VGND"
+merge "FILLER_0_4_27/VGND" "FILLER_0_3_27/VGND"
+merge "FILLER_0_3_27/VGND" "FILLER_0_6_9/VNB"
+merge "FILLER_0_6_9/VNB" "FILLER_0_6_9/VGND"
+merge "FILLER_0_6_9/VGND" "FILLER_0_5_15/VNB"
+merge "FILLER_0_5_15/VNB" "FILLER_0_5_15/VGND"
+merge "FILLER_0_5_15/VGND" "_39_/VNB"
+merge "_39_/VNB" "_39_/VGND"
+merge "_39_/VGND" "FILLER_0_4_15/VNB"
+merge "FILLER_0_4_15/VNB" "FILLER_0_4_15/VGND"
+merge "FILLER_0_4_15/VGND" "_45_/VNB"
+merge "_45_/VNB" "_45_/VGND"
+merge "_45_/VGND" "FILLER_0_4_9/VNB"
+merge "FILLER_0_4_9/VNB" "FILLER_0_4_9/VGND"
+merge "FILLER_0_4_9/VGND" "FILLER_0_3_15/VGND"
+merge "FILLER_0_3_15/VGND" "output18/VNB"
+merge "output18/VNB" "output18/VGND"
+merge "output18/VGND" "PHY_12/VNB"
+merge "PHY_12/VNB" "PHY_12/VGND"
+merge "PHY_12/VGND" "PHY_10/VNB"
+merge "PHY_10/VNB" "PHY_10/VGND"
+merge "PHY_10/VGND" "FILLER_0_5_3/VNB"
+merge "FILLER_0_5_3/VNB" "FILLER_0_5_3/VGND"
+merge "FILLER_0_5_3/VGND" "PHY_8/VNB"
+merge "PHY_8/VNB" "PHY_8/VGND"
+merge "PHY_8/VGND" "FILLER_0_4_3/VNB"
+merge "FILLER_0_4_3/VNB" "FILLER_0_4_3/VGND"
+merge "FILLER_0_4_3/VGND" "PHY_6/VGND"
+merge "PHY_6/VGND" "FILLER_0_3_3/VGND"
+merge "FILLER_0_3_3/VGND" "_18_/VNB"
+merge "_18_/VNB" "PHY_7/VNB"
+merge "PHY_7/VNB" "_32_/VNB"
+merge "_32_/VNB" "FILLER_0_3_38/VNB"
+merge "FILLER_0_3_38/VNB" "PHY_5/VNB"
+merge "PHY_5/VNB" "PHY_5/VGND"
+merge "PHY_5/VGND" "input1/VNB"
+merge "input1/VNB" "input1/VGND"
+merge "input1/VGND" "FILLER_0_2_37/VNB"
+merge "FILLER_0_2_37/VNB" "FILLER_0_2_37/VGND"
+merge "FILLER_0_2_37/VGND" "_36_/VGND"
+merge "_36_/VGND" "PHY_3/VGND"
+merge "PHY_3/VGND" "FILLER_0_1_47/VGND"
+merge "FILLER_0_1_47/VGND" "_19_/VGND"
+merge "_19_/VGND" "FILLER_0_3_27/VNB"
+merge "FILLER_0_3_27/VNB" "_28_/VNB"
+merge "_28_/VNB" "_28_/VGND"
+merge "_28_/VGND" "TAP_27/VGND"
+merge "TAP_27/VGND" "_42_/VNB"
+merge "_42_/VNB" "_42_/VGND"
+merge "_42_/VGND" "_27_/VNB"
+merge "_27_/VNB" "_27_/VGND"
+merge "_27_/VGND" "FILLER_0_2_23/VNB"
+merge "FILLER_0_2_23/VNB" "FILLER_0_2_23/VGND"
+merge "FILLER_0_2_23/VGND" "FILLER_0_2_19/VNB"
+merge "FILLER_0_2_19/VNB" "FILLER_0_2_19/VGND"
+merge "FILLER_0_2_19/VGND" "_21_/VGND"
+merge "_21_/VGND" "_15_/VGND"
+merge "_15_/VGND" "FILLER_0_1_22/VGND"
+merge "FILLER_0_1_22/VGND" "FILLER_0_3_15/VNB"
+merge "FILLER_0_3_15/VNB" "_43_/VNB"
+merge "_43_/VNB" "_43_/VGND"
+merge "_43_/VGND" "_35_/VNB"
+merge "_35_/VNB" "_35_/VGND"
+merge "_35_/VGND" "output13/VGND"
+merge "output13/VGND" "_25_/VGND"
+merge "_25_/VGND" "output12/VGND"
+merge "output12/VGND" "FILLER_0_1_11/VGND"
+merge "FILLER_0_1_11/VGND" "PHY_6/VNB"
+merge "PHY_6/VNB" "FILLER_0_3_3/VNB"
+merge "FILLER_0_3_3/VNB" "PHY_4/VNB"
+merge "PHY_4/VNB" "PHY_4/VGND"
+merge "PHY_4/VGND" "FILLER_0_2_3/VNB"
+merge "FILLER_0_2_3/VNB" "FILLER_0_2_3/VGND"
+merge "FILLER_0_2_3/VGND" "PHY_2/VGND"
+merge "PHY_2/VGND" "FILLER_0_1_3/VGND"
+merge "FILLER_0_1_3/VGND" "output17/VNB"
+merge "output17/VNB" "output17/VGND"
+merge "output17/VGND" "_36_/VNB"
+merge "_36_/VNB" "PHY_3/VNB"
+merge "PHY_3/VNB" "PHY_1/VNB"
+merge "PHY_1/VNB" "PHY_1/VGND"
+merge "PHY_1/VGND" "FILLER_0_1_47/VNB"
+merge "FILLER_0_1_47/VNB" "output11/VNB"
+merge "output11/VNB" "output11/VGND"
+merge "output11/VGND" "_19_/VNB"
+merge "_19_/VNB" "FILLER_0_0_35/VNB"
+merge "FILLER_0_0_35/VNB" "FILLER_0_0_35/VGND"
+merge "FILLER_0_0_35/VGND" "output9/VNB"
+merge "output9/VNB" "output9/VGND"
+merge "output9/VGND" "_21_/VNB"
+merge "_21_/VNB" "TAP_26/VGND"
+merge "TAP_26/VGND" "output6/VGND"
+merge "output6/VGND" "input4/VGND"
+merge "input4/VGND" "_23_/VGND"
+merge "_23_/VGND" "FILLER_0_0_9/VGND"
+merge "FILLER_0_0_9/VGND" "output15/VGND"
+merge "output15/VGND" "PHY_0/VGND"
+merge "PHY_0/VGND" "VGND"
+merge "VGND" "output6/VNB"
+merge "output6/VNB" "_15_/VNB"
+merge "_15_/VNB" "FILLER_0_1_22/VNB"
+merge "FILLER_0_1_22/VNB" "output13/VNB"
+merge "output13/VNB" "input4/VNB"
+merge "input4/VNB" "_25_/VNB"
+merge "_25_/VNB" "output12/VNB"
+merge "output12/VNB" "_23_/VNB"
+merge "_23_/VNB" "FILLER_0_1_11/VNB"
+merge "FILLER_0_1_11/VNB" "FILLER_0_0_9/VNB"
+merge "FILLER_0_0_9/VNB" "output15/VNB"
+merge "output15/VNB" "PHY_2/VNB"
+merge "PHY_2/VNB" "PHY_0/VNB"
+merge "PHY_0/VNB" "FILLER_0_1_3/VNB"
+merge "FILLER_0_1_3/VNB" "VSUBS"
+merge "input2/VPWR" "input2/VPB" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input2/VPB" "PHY_25/VPB"
+merge "PHY_25/VPB" "PHY_25/VPWR"
+merge "PHY_25/VPWR" "FILLER_0_12_41/VPWR"
+merge "FILLER_0_12_41/VPWR" "FILLER_0_12_41/VPB"
+merge "FILLER_0_12_41/VPB" "TAP_32/VPWR"
+merge "TAP_32/VPWR" "FILLER_0_12_29/VPB"
+merge "FILLER_0_12_29/VPB" "output10/VPB"
+merge "output10/VPB" "_20_/VPB"
+merge "_20_/VPB" "FILLER_0_12_19/VPB"
+merge "FILLER_0_12_19/VPB" "output8/VPB"
+merge "output8/VPB" "PHY_24/VPB"
+merge "PHY_24/VPB" "FILLER_0_12_3/VPB"
+merge "FILLER_0_12_3/VPB" "FILLER_0_12_29/VPWR"
+merge "FILLER_0_12_29/VPWR" "_20_/VPWR"
+merge "_20_/VPWR" "FILLER_0_12_19/VPWR"
+merge "FILLER_0_12_19/VPWR" "output10/VPWR"
+merge "output10/VPWR" "output8/VPWR"
+merge "output8/VPWR" "PHY_24/VPWR"
+merge "PHY_24/VPWR" "FILLER_0_12_3/VPWR"
+merge "FILLER_0_12_3/VPWR" "output5/VPWR"
+merge "output5/VPWR" "output5/VPB"
+merge "output5/VPB" "PHY_23/VPWR"
+merge "PHY_23/VPWR" "PHY_23/VPB"
+merge "PHY_23/VPB" "FILLER_0_11_46/VPWR"
+merge "FILLER_0_11_46/VPWR" "FILLER_0_11_46/VPB"
+merge "FILLER_0_11_46/VPB" "output16/VPWR"
+merge "output16/VPWR" "output14/VPWR"
+merge "output14/VPWR" "output14/VPB"
+merge "output14/VPB" "PHY_21/VPB"
+merge "PHY_21/VPB" "PHY_21/VPWR"
+merge "PHY_21/VPWR" "FILLER_0_10_40/VPWR"
+merge "FILLER_0_10_40/VPWR" "FILLER_0_10_40/VPB"
+merge "FILLER_0_10_40/VPB" "_17_/VPWR"
+merge "_17_/VPWR" "_17_/VPB"
+merge "_17_/VPB" "FILLER_0_10_35/VPWR"
+merge "FILLER_0_10_35/VPWR" "FILLER_0_10_35/VPB"
+merge "FILLER_0_10_35/VPB" "PHY_19/VPWR"
+merge "PHY_19/VPWR" "PHY_19/VPB"
+merge "PHY_19/VPB" "FILLER_0_9_47/VPWR"
+merge "FILLER_0_9_47/VPWR" "FILLER_0_9_47/VPB"
+merge "FILLER_0_9_47/VPB" "FILLER_0_9_39/VPWR"
+merge "FILLER_0_9_39/VPWR" "FILLER_0_9_39/VPB"
+merge "FILLER_0_9_39/VPB" "PHY_17/VPWR"
+merge "PHY_17/VPWR" "FILLER_0_8_47/VPWR"
+merge "FILLER_0_8_47/VPWR" "FILLER_0_8_41/VPWR"
+merge "FILLER_0_8_41/VPWR" "output16/VPB"
+merge "output16/VPB" "FILLER_0_11_28/VPWR"
+merge "FILLER_0_11_28/VPWR" "FILLER_0_11_28/VPB"
+merge "FILLER_0_11_28/VPB" "input3/VPWR"
+merge "input3/VPWR" "input3/VPB"
+merge "input3/VPB" "TAP_31/VPWR"
+merge "TAP_31/VPWR" "FILLER_0_10_29/VPB"
+merge "FILLER_0_10_29/VPB" "_41_/VPB"
+merge "_41_/VPB" "_22_/VPB"
+merge "_22_/VPB" "FILLER_0_11_9/VPB"
+merge "FILLER_0_11_9/VPB" "_31_/VPB"
+merge "_31_/VPB" "FILLER_0_10_16/VPB"
+merge "FILLER_0_10_16/VPB" "_24_/VPB"
+merge "_24_/VPB" "output19/VPB"
+merge "output19/VPB" "PHY_22/VPB"
+merge "PHY_22/VPB" "PHY_20/VPB"
+merge "PHY_20/VPB" "FILLER_0_10_3/VPB"
+merge "FILLER_0_10_3/VPB" "FILLER_0_10_29/VPWR"
+merge "FILLER_0_10_29/VPWR" "FILLER_0_9_27/VPWR"
+merge "FILLER_0_9_27/VPWR" "FILLER_0_9_27/VPB"
+merge "FILLER_0_9_27/VPB" "FILLER_0_9_15/VPB"
+merge "FILLER_0_9_15/VPB" "_30_/VPB"
+merge "_30_/VPB" "FILLER_0_9_7/VPB"
+merge "FILLER_0_9_7/VPB" "PHY_18/VPB"
+merge "PHY_18/VPB" "FILLER_0_9_3/VPB"
+merge "FILLER_0_9_3/VPB" "PHY_17/VPB"
+merge "PHY_17/VPB" "FILLER_0_8_47/VPB"
+merge "FILLER_0_8_47/VPB" "FILLER_0_8_41/VPB"
+merge "FILLER_0_8_41/VPB" "TAP_30/VPWR"
+merge "TAP_30/VPWR" "FILLER_0_8_29/VPB"
+merge "FILLER_0_8_29/VPB" "FILLER_0_8_27/VPB"
+merge "FILLER_0_8_27/VPB" "FILLER_0_8_21/VPB"
+merge "FILLER_0_8_21/VPB" "output7/VPB"
+merge "output7/VPB" "FILLER_0_8_9/VPB"
+merge "FILLER_0_8_9/VPB" "PHY_16/VPB"
+merge "PHY_16/VPB" "FILLER_0_8_29/VPWR"
+merge "FILLER_0_8_29/VPWR" "FILLER_0_8_27/VPWR"
+merge "FILLER_0_8_27/VPWR" "FILLER_0_8_21/VPWR"
+merge "FILLER_0_8_21/VPWR" "_41_/VPWR"
+merge "_41_/VPWR" "_22_/VPWR"
+merge "_22_/VPWR" "FILLER_0_11_9/VPWR"
+merge "FILLER_0_11_9/VPWR" "_31_/VPWR"
+merge "_31_/VPWR" "FILLER_0_10_16/VPWR"
+merge "FILLER_0_10_16/VPWR" "_24_/VPWR"
+merge "_24_/VPWR" "FILLER_0_9_15/VPWR"
+merge "FILLER_0_9_15/VPWR" "_30_/VPWR"
+merge "_30_/VPWR" "FILLER_0_9_7/VPWR"
+merge "FILLER_0_9_7/VPWR" "FILLER_0_8_9/VPWR"
+merge "FILLER_0_8_9/VPWR" "output19/VPWR"
+merge "output19/VPWR" "PHY_22/VPWR"
+merge "PHY_22/VPWR" "PHY_20/VPWR"
+merge "PHY_20/VPWR" "FILLER_0_10_3/VPWR"
+merge "FILLER_0_10_3/VPWR" "PHY_18/VPWR"
+merge "PHY_18/VPWR" "FILLER_0_9_3/VPWR"
+merge "FILLER_0_9_3/VPWR" "output7/VPWR"
+merge "output7/VPWR" "PHY_16/VPWR"
+merge "PHY_16/VPWR" "_34_/VPWR"
+merge "_34_/VPWR" "_34_/VPB"
+merge "_34_/VPB" "PHY_15/VPWR"
+merge "PHY_15/VPWR" "PHY_15/VPB"
+merge "PHY_15/VPB" "PHY_13/VPWR"
+merge "PHY_13/VPWR" "PHY_13/VPB"
+merge "PHY_13/VPB" "FILLER_0_7_40/VPWR"
+merge "FILLER_0_7_40/VPWR" "FILLER_0_7_40/VPB"
+merge "FILLER_0_7_40/VPB" "_44_/VPWR"
+merge "_44_/VPWR" "_44_/VPB"
+merge "_44_/VPB" "_26_/VPWR"
+merge "_26_/VPWR" "_26_/VPB"
+merge "_26_/VPB" "_33_/VPWR"
+merge "_33_/VPWR" "_33_/VPB"
+merge "_33_/VPB" "TAP_29/VPWR"
+merge "TAP_29/VPWR" "FILLER_0_6_29/VPB"
+merge "FILLER_0_6_29/VPB" "FILLER_0_6_27/VPB"
+merge "FILLER_0_6_27/VPB" "_16_/VPB"
+merge "_16_/VPB" "FILLER_0_7_20/VPB"
+merge "FILLER_0_7_20/VPB" "FILLER_0_6_21/VPB"
+merge "FILLER_0_6_21/VPB" "_29_/VPB"
+merge "_29_/VPB" "FILLER_0_7_8/VPB"
+merge "FILLER_0_7_8/VPB" "FILLER_0_6_9/VPB"
+merge "FILLER_0_6_9/VPB" "output18/VPB"
+merge "output18/VPB" "PHY_14/VPB"
+merge "PHY_14/VPB" "PHY_12/VPB"
+merge "PHY_12/VPB" "FILLER_0_7_3/VPB"
+merge "FILLER_0_7_3/VPB" "FILLER_0_6_29/VPWR"
+merge "FILLER_0_6_29/VPWR" "FILLER_0_6_27/VPWR"
+merge "FILLER_0_6_27/VPWR" "_16_/VPWR"
+merge "_16_/VPWR" "FILLER_0_7_20/VPWR"
+merge "FILLER_0_7_20/VPWR" "FILLER_0_6_21/VPWR"
+merge "FILLER_0_6_21/VPWR" "_29_/VPWR"
+merge "_29_/VPWR" "FILLER_0_7_8/VPWR"
+merge "FILLER_0_7_8/VPWR" "FILLER_0_6_9/VPWR"
+merge "FILLER_0_6_9/VPWR" "output18/VPWR"
+merge "output18/VPWR" "PHY_14/VPWR"
+merge "PHY_14/VPWR" "PHY_12/VPWR"
+merge "PHY_12/VPWR" "FILLER_0_7_3/VPWR"
+merge "FILLER_0_7_3/VPWR" "output20/VPWR"
+merge "output20/VPWR" "output20/VPB"
+merge "output20/VPB" "PHY_11/VPWR"
+merge "PHY_11/VPWR" "PHY_11/VPB"
+merge "PHY_11/VPB" "FILLER_0_5_40/VPWR"
+merge "FILLER_0_5_40/VPWR" "FILLER_0_5_40/VPB"
+merge "FILLER_0_5_40/VPB" "_38_/VPWR"
+merge "_38_/VPWR" "_38_/VPB"
+merge "_38_/VPB" "PHY_9/VPB"
+merge "PHY_9/VPB" "FILLER_0_4_44/VPB"
+merge "FILLER_0_4_44/VPB" "PHY_9/VPWR"
+merge "PHY_9/VPWR" "FILLER_0_4_44/VPWR"
+merge "FILLER_0_4_44/VPWR" "_40_/VPWR"
+merge "_40_/VPWR" "_40_/VPB"
+merge "_40_/VPB" "FILLER_0_5_32/VPWR"
+merge "FILLER_0_5_32/VPWR" "FILLER_0_5_32/VPB"
+merge "FILLER_0_5_32/VPB" "_37_/VPWR"
+merge "_37_/VPWR" "_37_/VPB"
+merge "_37_/VPB" "TAP_28/VPWR"
+merge "TAP_28/VPWR" "FILLER_0_4_29/VPB"
+merge "FILLER_0_4_29/VPB" "FILLER_0_4_27/VPB"
+merge "FILLER_0_4_27/VPB" "FILLER_0_5_15/VPB"
+merge "FILLER_0_5_15/VPB" "_39_/VPB"
+merge "_39_/VPB" "FILLER_0_4_15/VPB"
+merge "FILLER_0_4_15/VPB" "_45_/VPB"
+merge "_45_/VPB" "FILLER_0_4_9/VPB"
+merge "FILLER_0_4_9/VPB" "PHY_10/VPB"
+merge "PHY_10/VPB" "FILLER_0_5_3/VPB"
+merge "FILLER_0_5_3/VPB" "PHY_8/VPB"
+merge "PHY_8/VPB" "FILLER_0_4_3/VPB"
+merge "FILLER_0_4_3/VPB" "FILLER_0_4_29/VPWR"
+merge "FILLER_0_4_29/VPWR" "FILLER_0_4_27/VPWR"
+merge "FILLER_0_4_27/VPWR" "FILLER_0_5_15/VPWR"
+merge "FILLER_0_5_15/VPWR" "_39_/VPWR"
+merge "_39_/VPWR" "FILLER_0_4_15/VPWR"
+merge "FILLER_0_4_15/VPWR" "_45_/VPWR"
+merge "_45_/VPWR" "FILLER_0_4_9/VPWR"
+merge "FILLER_0_4_9/VPWR" "PHY_10/VPWR"
+merge "PHY_10/VPWR" "FILLER_0_5_3/VPWR"
+merge "FILLER_0_5_3/VPWR" "PHY_8/VPWR"
+merge "PHY_8/VPWR" "FILLER_0_4_3/VPWR"
+merge "FILLER_0_4_3/VPWR" "_18_/VPWR"
+merge "_18_/VPWR" "_18_/VPB"
+merge "_18_/VPB" "PHY_7/VPWR"
+merge "PHY_7/VPWR" "PHY_7/VPB"
+merge "PHY_7/VPB" "_32_/VPWR"
+merge "_32_/VPWR" "_32_/VPB"
+merge "_32_/VPB" "FILLER_0_3_38/VPWR"
+merge "FILLER_0_3_38/VPWR" "FILLER_0_3_38/VPB"
+merge "FILLER_0_3_38/VPB" "PHY_5/VPWR"
+merge "PHY_5/VPWR" "PHY_5/VPB"
+merge "PHY_5/VPB" "input1/VPWR"
+merge "input1/VPWR" "input1/VPB"
+merge "input1/VPB" "FILLER_0_2_37/VPWR"
+merge "FILLER_0_2_37/VPWR" "FILLER_0_2_37/VPB"
+merge "FILLER_0_2_37/VPB" "FILLER_0_3_27/VPWR"
+merge "FILLER_0_3_27/VPWR" "FILLER_0_3_27/VPB"
+merge "FILLER_0_3_27/VPB" "_28_/VPWR"
+merge "_28_/VPWR" "_28_/VPB"
+merge "_28_/VPB" "TAP_27/VPWR"
+merge "TAP_27/VPWR" "_42_/VPB"
+merge "_42_/VPB" "_27_/VPB"
+merge "_27_/VPB" "FILLER_0_2_23/VPB"
+merge "FILLER_0_2_23/VPB" "FILLER_0_2_19/VPB"
+merge "FILLER_0_2_19/VPB" "FILLER_0_3_15/VPB"
+merge "FILLER_0_3_15/VPB" "_43_/VPB"
+merge "_43_/VPB" "_35_/VPB"
+merge "_35_/VPB" "PHY_6/VPB"
+merge "PHY_6/VPB" "FILLER_0_3_3/VPB"
+merge "FILLER_0_3_3/VPB" "PHY_4/VPB"
+merge "PHY_4/VPB" "FILLER_0_2_3/VPB"
+merge "FILLER_0_2_3/VPB" "_42_/VPWR"
+merge "_42_/VPWR" "_27_/VPWR"
+merge "_27_/VPWR" "FILLER_0_2_23/VPWR"
+merge "FILLER_0_2_23/VPWR" "FILLER_0_2_19/VPWR"
+merge "FILLER_0_2_19/VPWR" "FILLER_0_3_15/VPWR"
+merge "FILLER_0_3_15/VPWR" "_43_/VPWR"
+merge "_43_/VPWR" "_35_/VPWR"
+merge "_35_/VPWR" "PHY_6/VPWR"
+merge "PHY_6/VPWR" "FILLER_0_3_3/VPWR"
+merge "FILLER_0_3_3/VPWR" "PHY_4/VPWR"
+merge "PHY_4/VPWR" "FILLER_0_2_3/VPWR"
+merge "FILLER_0_2_3/VPWR" "output17/VPWR"
+merge "output17/VPWR" "output17/VPB"
+merge "output17/VPB" "_36_/VPWR"
+merge "_36_/VPWR" "_36_/VPB"
+merge "_36_/VPB" "PHY_3/VPB"
+merge "PHY_3/VPB" "PHY_1/VPB"
+merge "PHY_1/VPB" "FILLER_0_1_47/VPB"
+merge "FILLER_0_1_47/VPB" "PHY_3/VPWR"
+merge "PHY_3/VPWR" "PHY_1/VPWR"
+merge "PHY_1/VPWR" "FILLER_0_1_47/VPWR"
+merge "FILLER_0_1_47/VPWR" "output11/VPWR"
+merge "output11/VPWR" "output11/VPB"
+merge "output11/VPB" "_19_/VPWR"
+merge "_19_/VPWR" "_19_/VPB"
+merge "_19_/VPB" "FILLER_0_0_35/VPB"
+merge "FILLER_0_0_35/VPB" "FILLER_0_0_35/VPWR"
+merge "FILLER_0_0_35/VPWR" "output9/VPWR"
+merge "output9/VPWR" "output9/VPB"
+merge "output9/VPB" "_21_/VPWR"
+merge "_21_/VPWR" "_21_/VPB"
+merge "_21_/VPB" "TAP_26/VPWR"
+merge "TAP_26/VPWR" "output6/VPB"
+merge "output6/VPB" "output13/VPB"
+merge "output13/VPB" "_15_/VPB"
+merge "_15_/VPB" "FILLER_0_1_22/VPB"
+merge "FILLER_0_1_22/VPB" "input4/VPB"
+merge "input4/VPB" "_25_/VPB"
+merge "_25_/VPB" "output12/VPB"
+merge "output12/VPB" "_23_/VPB"
+merge "_23_/VPB" "FILLER_0_1_11/VPB"
+merge "FILLER_0_1_11/VPB" "FILLER_0_0_9/VPB"
+merge "FILLER_0_0_9/VPB" "output15/VPB"
+merge "output15/VPB" "PHY_2/VPB"
+merge "PHY_2/VPB" "PHY_0/VPB"
+merge "PHY_0/VPB" "FILLER_0_1_3/VPB"
+merge "FILLER_0_1_3/VPB" "output6/VPWR"
+merge "output6/VPWR" "_15_/VPWR"
+merge "_15_/VPWR" "FILLER_0_1_22/VPWR"
+merge "FILLER_0_1_22/VPWR" "output13/VPWR"
+merge "output13/VPWR" "input4/VPWR"
+merge "input4/VPWR" "_25_/VPWR"
+merge "_25_/VPWR" "output12/VPWR"
+merge "output12/VPWR" "_23_/VPWR"
+merge "_23_/VPWR" "FILLER_0_1_11/VPWR"
+merge "FILLER_0_1_11/VPWR" "FILLER_0_0_9/VPWR"
+merge "FILLER_0_0_9/VPWR" "output15/VPWR"
+merge "output15/VPWR" "PHY_2/VPWR"
+merge "PHY_2/VPWR" "PHY_0/VPWR"
+merge "PHY_0/VPWR" "FILLER_0_1_3/VPWR"
+merge "FILLER_0_1_3/VPWR" "VPWR"
+merge "_20_/A" "_24_/A_N" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_24_/A_N" "_30_/D_N"
+merge "_30_/D_N" "_26_/A_N"
+merge "_26_/A_N" "_45_/A"
+merge "_45_/A" "_28_/A_N"
+merge "_28_/A_N" "_21_/A_N"
+merge "_21_/A_N" "_19_/A"
+merge "_19_/A" "_15_/X"
+merge "_15_/X" "_43_/A"
+merge "_43_/A" "_23_/A"
+merge "_23_/A" "_00_"
+merge "output6/X" "out[10]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input2/A" "in[1]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_27_/X" "output17/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output17/A" "net17"
+merge "_20_/B" "_41_/A_N" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_41_/A_N" "_30_/B"
+merge "_30_/B" "_33_/A_N"
+merge "_33_/A_N" "_26_/B_N"
+merge "_26_/B_N" "_37_/B_N"
+merge "_37_/B_N" "_45_/C"
+merge "_45_/C" "_18_/X"
+merge "_18_/X" "_19_/D_N"
+merge "_19_/D_N" "_35_/B"
+merge "_35_/B" "_23_/C"
+merge "_23_/C" "_03_"
+merge "_20_/Y" "output13/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output13/A" "net13"
+merge "_31_/X" "_32_/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_32_/A" "_08_"
+merge "_26_/X" "_27_/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_27_/A" "_06_"
+merge "_22_/A" "_21_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_21_/X" "_04_"
+merge "_17_/A" "input3/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input3/X" "_24_/D"
+merge "_24_/D" "_26_/C"
+merge "_26_/C" "_37_/C"
+merge "_37_/C" "_39_/C"
+merge "_39_/C" "_28_/D"
+merge "_28_/D" "_43_/D"
+merge "_43_/D" "net3"
+merge "output15/A" "_23_/Y" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_23_/Y" "net15"
+merge "_20_/D_N" "_31_/A_N" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_31_/A_N" "_24_/B_N"
+merge "_24_/B_N" "_30_/A"
+merge "_30_/A" "_16_/X"
+merge "_16_/X" "_37_/A_N"
+merge "_37_/A_N" "_39_/A_N"
+merge "_39_/A_N" "_45_/B"
+merge "_45_/B" "_19_/B"
+merge "_19_/B" "_43_/B"
+merge "_43_/B" "_23_/B"
+merge "_23_/B" "_01_"
+merge "_34_/X" "output6/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output6/A" "net6"
+merge "output18/A" "_29_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_29_/X" "net18"
+merge "_24_/X" "_25_/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_25_/A" "_05_"
+merge "output10/A" "_42_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_42_/X" "net10"
+merge "_38_/A" "_37_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_37_/X" "_11_"
+merge "output18/X" "out[7]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_36_/A" "_35_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_35_/X" "_10_"
+merge "_44_/A" "_43_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_43_/X" "_14_"
+merge "_34_/A" "_33_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_33_/X" "_09_"
+merge "input2/X" "_41_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_41_/D" "_33_/D"
+merge "_33_/D" "_16_/A"
+merge "_16_/A" "_26_/D"
+merge "_26_/D" "_28_/B"
+merge "_28_/B" "_21_/D"
+merge "_21_/D" "_35_/C"
+merge "_35_/C" "net2"
+merge "_20_/C" "_17_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_17_/X" "_41_/B"
+merge "_41_/B" "_31_/B_N"
+merge "_31_/B_N" "_30_/C"
+merge "_30_/C" "_33_/B_N"
+merge "_33_/B_N" "_45_/D"
+merge "_45_/D" "_21_/B_N"
+merge "_21_/B_N" "_19_/C"
+merge "_19_/C" "_35_/A_N"
+merge "_35_/A_N" "_23_/D_N"
+merge "_23_/D_N" "_02_"
+merge "output5/A" "_45_/Y" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_45_/Y" "net5"
+merge "_41_/C" "_31_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_31_/D" "_33_/C"
+merge "_33_/C" "_37_/D"
+merge "_37_/D" "_39_/D"
+merge "_39_/D" "_15_/A"
+merge "_15_/A" "_35_/D"
+merge "_35_/D" "input4/X"
+merge "input4/X" "net4"
+merge "_31_/C" "_24_/C" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_24_/C" "_39_/B"
+merge "_39_/B" "_18_/A"
+merge "_18_/A" "input1/X"
+merge "input1/X" "_28_/C"
+merge "_28_/C" "_21_/C"
+merge "_21_/C" "_43_/C"
+merge "_43_/C" "net1"
+merge "output20/A" "_32_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_32_/X" "net20"
+merge "_29_/A" "_28_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_28_/X" "_07_"
+merge "output16/X" "out[5]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output8/A" "_38_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_38_/X" "net8"
+merge "_44_/X" "output11/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output11/A" "net11"
+merge "output14/X" "out[3]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output9/X" "out[13]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output12/X" "out[1]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_19_/Y" "output12/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output12/A" "net12"
+merge "_40_/X" "output9/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output9/A" "net9"
+merge "output7/X" "out[11]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input3/A" "in[2]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output14/A" "_22_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_22_/X" "net14"
+merge "_41_/X" "_42_/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_42_/A" "_13_"
+merge "output10/X" "out[14]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output16/A" "_25_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_25_/X" "net16"
+merge "output5/X" "out[0]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input1/A" "in[0]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output19/X" "out[8]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output19/A" "_30_/Y" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_30_/Y" "net19"
+merge "output11/X" "out[15]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output7/A" "_36_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_36_/X" "net7"
+merge "output17/X" "out[6]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output20/X" "out[9]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input4/A" "in[3]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output8/X" "out[12]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "output15/X" "out[4]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_40_/A" "_39_/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_39_/X" "_12_"
+merge "output13/X" "out[2]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

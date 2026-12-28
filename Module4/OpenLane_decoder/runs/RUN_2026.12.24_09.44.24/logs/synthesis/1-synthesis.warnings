@@ -1,0 +1,18 @@
+ABC: Warning: Detected 2 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+Warning: Wire decoder.\out [15] is used but has no driver.
+Warning: Wire decoder.\out [14] is used but has no driver.
+Warning: Wire decoder.\out [13] is used but has no driver.
+Warning: Wire decoder.\out [12] is used but has no driver.
+Warning: Wire decoder.\out [11] is used but has no driver.
+Warning: Wire decoder.\out [10] is used but has no driver.
+Warning: Wire decoder.\out [9] is used but has no driver.
+Warning: Wire decoder.\out [8] is used but has no driver.
+Warning: Wire decoder.\out [7] is used but has no driver.
+Warning: Wire decoder.\out [6] is used but has no driver.
+Warning: Wire decoder.\out [5] is used but has no driver.
+Warning: Wire decoder.\out [4] is used but has no driver.
+Warning: Wire decoder.\out [3] is used but has no driver.
+Warning: Wire decoder.\out [2] is used but has no driver.
+Warning: Wire decoder.\out [1] is used but has no driver.
+Warning: Wire decoder.\out [0] is used but has no driver.
+Warnings: 16 unique messages, 16 total
