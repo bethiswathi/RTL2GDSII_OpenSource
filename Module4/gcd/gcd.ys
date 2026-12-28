@@ -1,0 +1,12 @@
+read_verilog gcd.v
+hierarchy -check -top GCD
+proc; opt; fsm; opt; memory; opt
+techmap; opt
+dfflibmap -liberty /home/lab-user/Desktop/bootcamp-files/Tech-pdks/osu018/osu018_stdcells.lib
+abc -liberty /home/lab-user/Desktop/bootcamp-files/Tech-pdks/osu018/osu018_stdcells.lib
+clean
+show
+write_verilog -attr2comment gcd_synth.v
+stat -liberty /home/lab-user/Desktop/bootcamp-files/Tech-pdks/osu018/osu018_stdcells.lib
+
+
